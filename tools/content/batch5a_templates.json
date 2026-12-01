@@ -1,0 +1,10 @@
+{
+	"_note": "Batch 5 (2026-11-26): new computed star facts. Numbers come from each star's own catalog values (StarFacts).",
+	"realnightsky.fact.sun_from_here.bright": "Seen from this star, our Sun would be one of the brightest stars in the sky, at magnitude %s.",
+	"realnightsky.fact.sun_from_here.faint": "Seen from this star, our Sun would be an ordinary star of magnitude %s: easy to miss, but you could still spot it.",
+	"realnightsky.fact.sun_from_here.spyglass": "Seen from this star, our Sun would shrink to magnitude %s: too faint for the naked eye. You'd need a spyglass to find it.",
+	"realnightsky.fact.sun_from_here.lost": "Seen from this star, our Sun would be a speck of magnitude %s, lost among millions of faint stars.",
+	"realnightsky.fact.parallax_coin": "As Earth circles the Sun, this star seems to shift back and forth by a tiny angle: the width of a coin seen from %s km away. Measuring that shift is how we know its distance.",
+	"realnightsky.fact.warm_orbit_far": "It shines so strongly that a planet would have to orbit about %s times farther out than Earth does to be as comfortably warm as Earth.",
+	"realnightsky.fact.warm_orbit_near": "It's so dim that a planet would have to huddle in at about %s%% of Earth's distance from the Sun just to be as warm as Earth."
+}

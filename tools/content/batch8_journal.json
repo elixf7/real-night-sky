@@ -1,0 +1,12 @@
+{
+	"realnightsky.journal.planets": "Solar system",
+	"realnightsky.journal.filter.planets_and_moons": "Planets & moons",
+	"realnightsky.journal.filter.small_bodies": "Asteroids & comets",
+	"realnightsky.journal.filter.spacecraft": "Spacecraft",
+	"realnightsky.journal.tab_count": "%s/%s",
+	"realnightsky.journal.row_launch": "Launched",
+	"realnightsky.journal.row_earth": "Earth",
+	"realnightsky.journal.row_signal": "Radio time",
+	"realnightsky.journal.row_light": "Light time",
+	"realnightsky.journal.row_mag": "Magnitude"
+}

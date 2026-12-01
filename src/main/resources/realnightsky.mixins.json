@@ -1,0 +1,20 @@
+{
+	"required": true,
+	"package": "io.github.elixf7.realnightsky.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"AdvancementsScreenMixin",
+		"CameraMixin",
+		"ClientAdvancementsMixin",
+		"HudMixin",
+		"MinecraftMixin",
+		"MouseHandlerMixin",
+		"SkyRendererMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "realnightsky:gui/sprites/achievement/comet_and_get_it_locked"
+  }
+}

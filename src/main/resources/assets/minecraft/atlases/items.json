@@ -1,0 +1,9 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:directory",
+      "prefix": "gui/sprites/achievement/",
+      "source": "gui/sprites/achievement"
+    }
+  ]
+}

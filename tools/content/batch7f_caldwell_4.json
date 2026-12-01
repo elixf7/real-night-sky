@@ -1,0 +1,173 @@
+{
+	"_note": "Batch 7f (Phase 16, 2026-11-27): Stories and facts for Caldwell 91-109, the hand-picked nebulae, dark nebulae, and the Messier/Caldwell tab texts. Written by us (MIT).",
+	"realnightsky.journal.filter.caldwell.about": "In 1995 the British astronomer Patrick Moore published a list of 109 showpieces that Charles Messier's famous list left out, including the best of the southern sky, which Messier never saw from Paris. Messier had taken the letter M, so Moore used his other surname: he was Sir Patrick Caldwell-Moore. He presented the BBC's The Sky at Night for 55 years. The list runs from north (C1, near the pole) to south (C109).",
+	"realnightsky.journal.filter.messier.about": "Charles Messier hunted comets from Paris in the 1700s. Annoyed by fuzzy things that looked like comets but never moved, he listed them so other hunters could ignore them. His list of 110 became the most famous checklist in astronomy.",
+
+	"realnightsky.about.dso.c91": "On 20 May 1990 the Hubble Space Telescope opened its eyes, and the very first picture it took was of a few stars in this cluster. It was a test shot, but the stars came out sharper than any ground telescope could manage, even with Hubble's famously flawed mirror.\n\nThe Wishing Well Cluster is one of the finest in the southern sky: hundreds of stars scattered over an area wider than the full Moon in Carina, about 1,600 light-years away. In binoculars they glitter like coins at the bottom of a well, which gave it its name.\n\nLacaille found it in 1752 from the Cape of Good Hope. John Herschel called it one of the most brilliant clusters he had seen.",
+	"realnightsky.dso.c91.fact.1": "The first picture the Hubble Space Telescope ever took, on 20 May 1990, was of stars in this cluster.",
+	"realnightsky.dso.c91.fact.2": "Its stars glitter like coins at the bottom of a well: the Wishing Well Cluster.",
+	"realnightsky.dso.c91.fact.3": "It's wider than the full Moon and about 1,600 light-years away.",
+	"realnightsky.dso.c91.fact.4": "Lacaille found it in 1752.",
+
+	"realnightsky.about.dso.c93": "NGC 6752 is one of the brightest globular clusters in the sky, a ball of about a hundred thousand old stars in Pavo, the Peacock, about 13,000 light-years away. It's nicknamed the Great Peacock Globular.\n\nIts core is very dense, and it holds several pulsars: spinning neutron stars. One of them sits far out in the cluster's edges, perhaps kicked there by a close brush with a pair of other stars.\n\nJames Dunlop found it in 1826.",
+	"realnightsky.dso.c93.fact.1": "One of the brightest globular clusters, nicknamed the Great Peacock Globular.",
+	"realnightsky.dso.c93.fact.2": "It holds several pulsars; one was flung far out to the cluster's edge.",
+	"realnightsky.dso.c93.fact.3": "It's about 13,000 light-years away. James Dunlop found it in 1826.",
+
+	"realnightsky.about.dso.c94": "When John Herschel saw this cluster through his telescope at the Cape of Good Hope in the 1830s, he called it 'a casket of variously coloured precious stones'. Ever since, it's been the Jewel Box.\n\nMost of its stars are hot, blue-white giants, but near its middle shines one bright orange-red supergiant, like a ruby among diamonds. The cluster is only about 15 million years old, yet its biggest stars are already near the end of their lives.\n\nIt sits right beside Mimosa in the Southern Cross, and the Coalsack lies just to the south. Lacaille first recorded it in 1751. It's about 6,400 light-years away.",
+	"realnightsky.dso.c94.fact.1": "John Herschel called it 'a casket of variously coloured precious stones'.",
+	"realnightsky.dso.c94.fact.2": "One orange-red supergiant shines among its blue-white stars, like a ruby among diamonds.",
+	"realnightsky.dso.c94.fact.3": "It's only about 15 million years old.",
+	"realnightsky.dso.c94.fact.4": "It's right beside Mimosa in the Southern Cross, about 6,400 light-years away.",
+
+	"realnightsky.about.dso.c95": "NGC 6025 is a bright open cluster in Triangulum Australe, the Southern Triangle, about 2,500 light-years away: a few dozen stars in a little bar, easy in binoculars.\n\nLacaille found it in 1751 from the Cape of Good Hope.",
+	"realnightsky.dso.c95.fact.1": "A bright little bar of stars in the Southern Triangle, about 2,500 light-years away.",
+	"realnightsky.dso.c95.fact.2": "Lacaille found it in 1751.",
+
+	"realnightsky.about.dso.c96": "NGC 2516 is a big, bright cluster in Carina, easy to see with the naked eye: a southern version of the Beehive, hence its nickname, the Southern Beehive.\n\nIt's about 1,300 light-years away and about 100 million years old. Among its hundred or so stars are a few red giants that stand out in binoculars.\n\nLacaille found it in 1751.",
+	"realnightsky.dso.c96.fact.1": "A naked-eye cluster that looks like the Beehive: the Southern Beehive.",
+	"realnightsky.dso.c96.fact.2": "It's about 100 million years old and 1,300 light-years away.",
+	"realnightsky.dso.c96.fact.3": "Lacaille found it in 1751.",
+
+	"realnightsky.about.dso.c97": "The Pearl Cluster, NGC 3766, is a rich, compact cluster of young stars in Centaurus, about 5,800 light-years away. In a small telescope it looks like a string of pearls on black velvet.\n\nIt's only about 15 million years old, and it's full of variable stars, some of them a new kind of small, fast pulsating star first found here.\n\nLacaille found it in 1751.",
+	"realnightsky.dso.c97.fact.1": "Its stars look like strings of pearls: the Pearl Cluster.",
+	"realnightsky.dso.c97.fact.2": "It's full of variable stars, including a new kind of pulsating star first found here.",
+	"realnightsky.dso.c97.fact.3": "It's about 5,800 light-years away. Lacaille found it in 1751.",
+
+	"realnightsky.about.dso.c98": "NGC 4609 is a small cluster seen through the edge of the Coalsack, the dark dust cloud beside the Southern Cross, so it's nicknamed the Coalsack Cluster.\n\nThe cluster is about 4,200 light-years away, far behind the dust, which is only about 600 light-years away. Its light is dimmed and reddened on the way to us.",
+	"realnightsky.dso.c98.fact.1": "We see it through the edge of the Coalsack: the Coalsack Cluster.",
+	"realnightsky.dso.c98.fact.2": "It's about 4,200 light-years away, far behind the dust cloud.",
+
+	"realnightsky.about.dso.c99": "Beside the Southern Cross there's a hole in the Milky Way: a dark patch about seven full Moons wide where the river of stars seems to stop. It's the Coalsack, the most famous dark nebula in the sky, easy to see with the naked eye.\n\nIt isn't empty. It's a cloud of dust about 590 light-years away and roughly 70 light-years across, thick enough to block the light of the Milky Way's stars behind it. A few faint stars show through: those are in front of it.\n\nEuropean sailors in the southern seas named it the Coal Sack centuries ago. Many peoples of the southern hemisphere saw it as part of their own constellations, made of dark clouds rather than stars.",
+	"realnightsky.dso.c99.fact.1": "A cloud of dust that blocks the Milky Way's light: the most famous dark nebula.",
+	"realnightsky.dso.c99.fact.2": "It's about 590 light-years away and about 70 light-years across.",
+	"realnightsky.dso.c99.fact.3": "It's about seven full Moons wide, beside the Southern Cross.",
+	"realnightsky.dso.c99.fact.4": "The stars you see in it are in front of the cloud.",
+
+	"realnightsky.about.dso.c100": "IC 2944 is a cloud of glowing gas in Centaurus around a cluster of young stars, nicknamed the Running Chicken Nebula for the bird some see in its shape.\n\nIn front of it float small, dark, dense clouds called Thackeray's globules, after the astronomer A. David Thackeray, who spotted them in 1950. They're being eaten away by the light of the hot stars around them.\n\nMoore's original list called it the Gamma Centauri Cluster, a mistake: it lies around Lambda Centauri, a bright star in front of it. The nebula is about 6,000 light-years away.",
+	"realnightsky.dso.c100.fact.1": "Small dark clouds in front of it, Thackeray's globules, were spotted in 1950.",
+	"realnightsky.dso.c100.fact.2": "Some see a running chicken in its shape.",
+	"realnightsky.dso.c100.fact.3": "Moore first listed it as the Gamma Centauri Cluster by mistake.",
+	"realnightsky.dso.c100.fact.4": "It's about 6,000 light-years away.",
+
+	"realnightsky.about.dso.c101": "NGC 6744 is a big spiral galaxy in Pavo that's often called the Milky Way's look-alike. It has a bar in its middle, a ring and long, patchy arms. Seen from far away, our galaxy would probably look a lot like this.\n\nIt's about 24 million light-years away, and bigger than the Milky Way. James Dunlop found it in 1826.",
+	"realnightsky.dso.c101.fact.1": "Often called the Milky Way's look-alike: barred, with long patchy arms.",
+	"realnightsky.dso.c101.fact.2": "It's about 24 million light-years away. James Dunlop found it in 1826.",
+
+	"realnightsky.about.dso.c102": "IC 2602 is a bright, naked-eye cluster in Carina around the star Theta Carinae. It's as bright as the Pleiades and about the same age, so it's called the Southern Pleiades.\n\nIt's only about 480 light-years away, one of the nearest clusters to us. Its stars are young, hot and blue-white, roughly 30 to 50 million years old.\n\nLacaille found it in 1751.",
+	"realnightsky.dso.c102.fact.1": "As bright as the Pleiades and similar in age: the Southern Pleiades.",
+	"realnightsky.dso.c102.fact.2": "It's only about 480 light-years away.",
+	"realnightsky.dso.c102.fact.3": "Lacaille found it in 1751.",
+
+	"realnightsky.about.dso.c103": "The Tarantula Nebula is the biggest, busiest star nursery near the Milky Way, in the Large Magellanic Cloud, about 160,000 light-years away. If it were as close as the Orion Nebula, it would be bright enough to cast shadows on Earth.\n\nAt its heart is the cluster R136, which holds the most massive stars known, some over 200 times the mass of the Sun. Their light and winds sculpt the cloud into spidery filaments.\n\nIn 1987 a star on its edge exploded: Supernova 1987A, the nearest supernova seen since the telescope was invented. Lacaille thought the nebula was a star and called it 30 Doradus.",
+	"realnightsky.dso.c103.fact.1": "If it were as close as the Orion Nebula, it would cast shadows on Earth.",
+	"realnightsky.dso.c103.fact.2": "Its cluster R136 holds the most massive stars known, some over 200 Suns.",
+	"realnightsky.dso.c103.fact.3": "Supernova 1987A exploded at its edge, the nearest supernova since the telescope's invention.",
+	"realnightsky.dso.c103.fact.4": "It's in the Large Magellanic Cloud, about 160,000 light-years away.",
+
+	"realnightsky.about.dso.c104": "NGC 362 is a globular cluster in Tucana that looks like it belongs to the Small Magellanic Cloud, but it's a trick of the eye. It's a Milky Way cluster about 28,000 light-years away, in front of the Cloud, which is seven times farther.\n\nIt's also young for a globular, a couple of billion years younger than most.\n\nJames Dunlop found it in 1826.",
+	"realnightsky.dso.c104.fact.1": "It's in front of the Small Magellanic Cloud, which is about seven times farther away.",
+	"realnightsky.dso.c104.fact.2": "It's younger than most globulars, by a couple of billion years.",
+	"realnightsky.dso.c104.fact.3": "It's about 28,000 light-years away. James Dunlop found it in 1826.",
+
+	"realnightsky.about.dso.c105": "NGC 4833 is a globular cluster in Musca, the Fly, about 21,500 light-years away. Dust in the Milky Way in front of it dims and reddens its light.\n\nLacaille found it in 1751.",
+	"realnightsky.dso.c105.fact.1": "It's in Musca, the Fly, dimmed by dust in front of it.",
+	"realnightsky.dso.c105.fact.2": "It's about 21,500 light-years away. Lacaille found it in 1751.",
+
+	"realnightsky.about.dso.c107": "NGC 6101 is a faint, loose globular cluster in Apus, the Bird of Paradise, a constellation added by Dutch navigators in the 1590s. It's about 50,000 light-years away.\n\nIt's unusually loose and spread out for a globular cluster.\n\nJames Dunlop found it in 1826.",
+	"realnightsky.dso.c107.fact.1": "It's in Apus, the Bird of Paradise, added by Dutch navigators in the 1590s.",
+	"realnightsky.dso.c107.fact.2": "It's about 50,000 light-years away. James Dunlop found it in 1826.",
+
+	"realnightsky.about.dso.c108": "NGC 4372 is a loose globular cluster in Musca, about 19,000 light-years away, partly hidden by dust.\n\nRight beside it runs one of the most striking dark clouds in the sky, a thin, dark streak against the Milky Way about three degrees long, nicknamed the Dark Doodad.\n\nJames Dunlop found the cluster in 1826.",
+	"realnightsky.dso.c108.fact.1": "Beside it runs the Dark Doodad, a thin dark cloud three degrees long.",
+	"realnightsky.dso.c108.fact.2": "It's about 19,000 light-years away. James Dunlop found it in 1826.",
+
+	"realnightsky.about.dso.c109": "NGC 3195 is the last object on the Caldwell list: the most southerly, in Chamaeleon, near the south celestial pole. From most of the northern hemisphere it never rises.\n\nIt's a small, faint planetary nebula about 5,400 light-years away, the shed shell of a dying Sun-like star. John Herschel found it in 1835 from the Cape of Good Hope.",
+	"realnightsky.dso.c109.fact.1": "Caldwell 109: the most southerly object on the list.",
+	"realnightsky.dso.c109.fact.2": "It's so far south that from most of the northern hemisphere it never rises.",
+	"realnightsky.dso.c109.fact.3": "John Herschel found it in 1835.",
+
+	"realnightsky.about.dso.b33": "In 1888 Williamina Fleming was studying photographic plates at the Harvard College Observatory. She had come there as a maid and become one of the observatory's 'computers', the women who studied the plates. On one of them she noticed a strange dark shape against a glowing strip in Orion: the Horsehead Nebula.\n\nThe horse is a cloud of cold dust and gas, part of a much bigger dark cloud, standing in front of the glowing strip IC 434. The glow is lit by Sigma Orionis, and its ultraviolet light is slowly eating the horse away. In about five million years it will be gone.\n\nIt's about 1,375 light-years away, just south of Alnitak, the eastern star of Orion's Belt. The James Webb Space Telescope photographed its mane in 2024.",
+	"realnightsky.dso.b33.fact.1": "Williamina Fleming found it in 1888 on a photograph at Harvard.",
+	"realnightsky.dso.b33.fact.2": "It's a dark cloud of dust in front of the glowing strip IC 434.",
+	"realnightsky.dso.b33.fact.3": "Starlight is eating it away: in about five million years it will be gone.",
+	"realnightsky.dso.b33.fact.4": "It's very hard to see by eye; most observers need a special filter and a big telescope.",
+
+	"realnightsky.about.dso.ic434": "IC 434 is the long strip of glowing hydrogen that runs south from Alnitak in Orion's Belt. Its east edge is the front of a huge dark cloud of dust, and that's where the Horsehead Nebula pokes out, silhouetted against the glow.\n\nThe gas is lit by Sigma Orionis, a group of hot stars to the west. Their light is eroding the dark cloud, and the bright edge marks where it's happening.",
+	"realnightsky.dso.ic434.fact.1": "It's the glowing backdrop of the Horsehead Nebula.",
+	"realnightsky.dso.ic434.fact.2": "It's lit by the hot stars of Sigma Orionis, to the west.",
+
+	"realnightsky.about.dso.ngc2024": "The Flame Nebula sits just east of Alnitak, the eastern star of Orion's Belt: a glowing cloud split by dark, branching lanes of dust that make it look like flames or a burning tree.\n\nFor a long time astronomers thought Alnitak lit it. In fact the light comes from a hot young star hidden behind the dust in its middle, found with infrared telescopes. Infrared images also show a whole cluster of newborn stars inside it, only a few hundred thousand years old.\n\nIt's about 1,350 light-years away. William Herschel found it in 1786.",
+	"realnightsky.dso.ngc2024.fact.1": "It's lit by a hot young star hidden in its middle, not by Alnitak beside it.",
+	"realnightsky.dso.ngc2024.fact.2": "Infrared images show a cluster of newborn stars inside it.",
+	"realnightsky.dso.ngc2024.fact.3": "Its dark lanes of dust make it look like flames.",
+	"realnightsky.dso.ngc2024.fact.4": "It's about 1,350 light-years away. William Herschel found it in 1786.",
+
+	"realnightsky.about.dso.ngc281": "The Pacman Nebula in Cassiopeia got its name from its shape: a round glow with a dark wedge biting into it, like the arcade character with its mouth open.\n\nThe 'mouth' is a lane of dust in front of the glowing gas. Inside sits a young cluster, IC 1590, whose hot stars light the cloud. Small dark knots in it, Bok globules, may be stars in the making.\n\nE. E. Barnard found it in 1883. It's about 9,500 light-years away.",
+	"realnightsky.dso.ngc281.fact.1": "Its dark lane of dust looks like Pac-Man's open mouth.",
+	"realnightsky.dso.ngc281.fact.2": "It's lit by the young cluster IC 1590 inside it.",
+	"realnightsky.dso.ngc281.fact.3": "E. E. Barnard found it in 1883. It's about 9,500 light-years away.",
+
+	"realnightsky.about.dso.ic1396": "IC 1396 is a huge, faint ring of glowing gas in Cepheus, about two and a half degrees wide, lit by a cluster of hot young stars in its middle. Just north of it shines Mu Cephei, William Herschel's 'Garnet Star', one of the biggest stars known.\n\nOn its western side, a dark, curling column of dust pushes into the glow: the Elephant's Trunk. Its edge is lit up bright where the stars' light hits it, and inside it new stars are forming.\n\nThe whole cloud is about 2,400 light-years away.",
+	"realnightsky.dso.ic1396.fact.1": "The Elephant's Trunk is a dark column of dust curling into the glow, with new stars forming inside.",
+	"realnightsky.dso.ic1396.fact.2": "Mu Cephei, the Garnet Star, shines just north of it.",
+	"realnightsky.dso.ic1396.fact.3": "It's about two and a half degrees wide: five full Moons.",
+
+	"realnightsky.about.dso.ngc2359": "Thor's Helmet is a bubble of gas in Canis Major with wing-like streamers on each side, like the winged helmet of the Norse god.\n\nIt's blown by WR 7, a Wolf-Rayet star: a massive star near the end of its life, shedding its outer layers in a fierce wind. That wind is inflating the bubble into the surrounding cloud.\n\nIt's about 12,000 light-years away. William Herschel found it in 1785.",
+	"realnightsky.dso.ngc2359.fact.1": "Its bubble is blown by WR 7, a dying, massive Wolf-Rayet star.",
+	"realnightsky.dso.ngc2359.fact.2": "Its wings make it look like the winged helmet of the Norse god Thor.",
+	"realnightsky.dso.ngc2359.fact.3": "It's about 12,000 light-years away. William Herschel found it in 1785.",
+
+	"realnightsky.about.dso.ngc6334": "The Cat's Paw Nebula in Scorpius is one of the busiest star nurseries in the Milky Way. In photographs its glowing lobes look like the pads of a cat's paw print.\n\nInside it, hidden by dust, are tens of thousands of young stars, some of them very massive. Each lobe is a bubble of gas lit up by a big young star or cluster inside.\n\nIt's about 4,400 light-years away. John Herschel found it in 1837.",
+	"realnightsky.dso.ngc6334.fact.1": "Its glowing lobes look like the pads of a cat's paw print.",
+	"realnightsky.dso.ngc6334.fact.2": "It's one of the most active star nurseries in the Milky Way.",
+	"realnightsky.dso.ngc6334.fact.3": "It's about 4,400 light-years away. John Herschel found it in 1837.",
+
+	"realnightsky.about.dso.ngc1977": "Just north of the Orion Nebula, in Orion's Sword, is a pale glow of dust lit by young stars. Lanes of darker dust across it make a shape like a figure running: the Running Man Nebula.\n\nIt's mostly a reflection nebula, dust reflecting blue starlight, with some glowing hydrogen mixed in. It's part of the same giant cloud as the Orion Nebula, about 1,500 light-years away.\n\nWilliam Herschel found it in 1786.",
+	"realnightsky.dso.ngc1977.fact.1": "Dark lanes across its glow look like a figure running.",
+	"realnightsky.dso.ngc1977.fact.2": "It's in Orion's Sword, just north of the Orion Nebula.",
+	"realnightsky.dso.ngc1977.fact.3": "William Herschel found it in 1786.",
+
+	"realnightsky.about.dso.ngc2174": "The Monkey Head Nebula is a cloud of glowing gas in northern Orion, near the border of Gemini. Its outline looks like the profile of a monkey's head.\n\nIt's a star nursery about 6,400 light-years away. For its 24th birthday in 2014, Hubble photographed it in infrared, which showed the pillars of dust inside and the young stars hidden in them.",
+	"realnightsky.dso.ngc2174.fact.1": "Its outline looks like a monkey's head in profile.",
+	"realnightsky.dso.ngc2174.fact.2": "Hubble photographed it in infrared for its 24th anniversary, in 2014.",
+	"realnightsky.dso.ngc2174.fact.3": "It's about 6,400 light-years away.",
+
+	"realnightsky.about.dso.ngc2736": "The Pencil Nebula is a thin, straight streak of glowing gas in Vela: one bright piece of a far bigger wreck. It's part of the Vela Supernova Remnant, the expanding shell of a star that exploded about 11,000 years ago.\n\nThe shock wave from that blast is still moving at hundreds of thousands of kilometers per hour, and the Pencil is a spot where it hits denser gas edge-on, so we see it as a line.\n\nIt's about 800 light-years away. John Herschel found it in 1835.",
+	"realnightsky.dso.ngc2736.fact.1": "It's one bright piece of the Vela Supernova Remnant, from an explosion about 11,000 years ago.",
+	"realnightsky.dso.ngc2736.fact.2": "We see the shock wave edge-on, so it looks like a straight line.",
+	"realnightsky.dso.ngc2736.fact.3": "It's about 800 light-years away. John Herschel found it in 1835.",
+
+	"realnightsky.about.dso.ic443": "The Jellyfish Nebula is the wreck of a star that exploded somewhere between 3,000 and 30,000 years ago, near the feet of Gemini. Its bright, curved edge is the jellyfish's bell; fainter strands hang below like tentacles.\n\nThe blast is running into a dense cloud of gas, and in 2013 the Fermi gamma-ray telescope used this collision to show something long suspected: supernova remnants like this one speed up cosmic rays, the fast particles that rain onto Earth from space.\n\nThe neutron star left by the explosion has been found, racing away from the center. The nebula is about 5,000 light-years away.",
+	"realnightsky.dso.ic443.fact.1": "Fermi showed in 2013 that remnants like this one speed up cosmic rays.",
+	"realnightsky.dso.ic443.fact.2": "The neutron star left by the explosion is racing away from its center.",
+	"realnightsky.dso.ic443.fact.3": "It's about 5,000 light-years away, between Eta and Mu Geminorum.",
+
+	"realnightsky.about.dso.ngc1499": "The California Nebula is a long cloud of glowing hydrogen in Perseus, about two and a half degrees long and shaped like the state of California. E. E. Barnard found it in 1884.\n\nIt's lit by Menkib (Xi Persei), a very hot star that's itself a runaway, racing through space. Its ultraviolet light makes the hydrogen glow.\n\nIt's big but very faint: cameras pick it up easily, but most eyes need a filter. It's about 1,000 light-years away.",
+	"realnightsky.dso.ngc1499.fact.1": "It's shaped like the state of California, about five full Moons long.",
+	"realnightsky.dso.ngc1499.fact.2": "It's lit by Menkib (Xi Persei), a hot runaway star.",
+	"realnightsky.dso.ngc1499.fact.3": "E. E. Barnard found it in 1884.",
+
+	"realnightsky.about.dso.ic1805": "The Heart Nebula in Cassiopeia is a loop of glowing gas shaped like a heart, about two and a half degrees wide. Its hot young stars, in the cluster Melotte 15 at its center, have blown out its middle and light up its edges.\n\nBeside it is the Soul Nebula, and together they're known as the Heart and Soul. Both are about 7,500 light-years away, in the Perseus Arm of the Milky Way.",
+	"realnightsky.dso.ic1805.fact.1": "Its young cluster, Melotte 15, has blown out its middle.",
+	"realnightsky.dso.ic1805.fact.2": "With the Soul Nebula beside it, it's known as the Heart and Soul.",
+	"realnightsky.dso.ic1805.fact.3": "It's about 7,500 light-years away.",
+
+	"realnightsky.about.dso.ic1848": "The Soul Nebula is the Heart Nebula's partner in Cassiopeia, a glowing cloud lit by young star clusters inside it. It's a busy nursery, where new stars are still forming in pillars and knots of dust.\n\nIt's about 7,500 light-years away.",
+	"realnightsky.dso.ic1848.fact.1": "Together with the Heart Nebula it makes the Heart and Soul.",
+	"realnightsky.dso.ic1848.fact.2": "It's about 7,500 light-years away, a nursery of new stars.",
+
+	"realnightsky.about.dso.ic5070": "The Pelican Nebula is the western part of the same great cloud as the North America Nebula, separated from it by a lane of dark dust. Its bright ridge looks like a pelican's head and long beak.\n\nThat ridge is a front where hot young stars are eating into the cloud, and new stars are forming there. It's about 1,800 light-years away.",
+	"realnightsky.dso.ic5070.fact.1": "It's part of the same cloud as the North America Nebula, split by a dark lane.",
+	"realnightsky.dso.ic5070.fact.2": "Its bright ridge is a front where young stars eat into the cloud.",
+
+	"realnightsky.about.dso.pipe": "Against the bright star clouds near the Milky Way's center, south of Ophiuchus, lies a dark shape like a tobacco pipe: a long stem with a bowl at one end. It's the Pipe Nebula, a cloud of cold dust about 650 light-years away, easy to see with the naked eye from a dark site.\n\nE. E. Barnard photographed and catalogued its dark pieces in the early 1900s: the stem is Barnard 59, 65, 66 and 67, and the bowl is Barnard 78.\n\nThe Pipe is surprisingly quiet. It holds dozens of dense cores, but only one corner of it, around Barnard 59, is actually making stars.",
+	"realnightsky.dso.pipe.fact.1": "Its stem and bowl are Barnard's dark nebulae 59 to 67 and 78.",
+	"realnightsky.dso.pipe.fact.2": "Only one corner of it, Barnard 59, is making stars.",
+	"realnightsky.dso.pipe.fact.3": "It's about 650 light-years away, visible to the naked eye under a dark sky.",
+
+	"realnightsky.about.dso.great_rift": "On a dark summer night the Milky Way looks split in two from Cygnus down through Aquila: a long, dark lane running along its middle. That's the Great Rift, also called the Cygnus Rift.\n\nIt's not a gap in the stars. It's a chain of dust clouds in the spiral arm we live in, a few thousand light-years away, blocking the light of the stars behind them.\n\nMany cultures saw figures in it, made of darkness rather than stars. It's best from a dark site, far from city lights.",
+	"realnightsky.dso.great_rift.fact.1": "It's a chain of dust clouds in our own spiral arm, blocking the light behind.",
+	"realnightsky.dso.great_rift.fact.2": "It splits the summer Milky Way in two, from Cygnus to Aquila.",
+	"realnightsky.dso.great_rift.fact.3": "It's best seen from a dark site, far from city lights."
+}

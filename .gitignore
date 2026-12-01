@@ -1,0 +1,44 @@
+# Gradle
+.gradle/
+build/
+out/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Fabric Loom run directories
+run/
+runs/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Local scratch: downloaded shader packs, catalogs, test jars (never commit third-party files)
+scratch/
+third_party_downloads/
+
+# Java crash/profiling dumps
+hs_err_*.log
+replay_*.log
+*.hprof
+*.jfr
+
+# Python bytecode from the tools/ scripts
+__pycache__/
+
+# Game logs written when the client is started from the repo root
+logs/
+
+# Private development notes and drafts. Only the README's pictures and the performance report are public.
+CLAUDE.md
+.claude/
+docs/*
+!docs/images/
+!docs/performance-report.md

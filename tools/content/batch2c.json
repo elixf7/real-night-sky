@@ -1,0 +1,98 @@
+{
+	"_comment": "Phase 10 content, batch 2c: constellations Pavo to Vulpecula (2026-11-26).",
+
+	"realnightsky.lore.Pav.fact.1": "Its brightest star is simply called Peacock: a hot blue-white star about 180 light-years away.",
+	"realnightsky.lore.Pav.fact.2": "NGC 6752, one of the brightest globular clusters in the sky, lies in Pavo.",
+	"realnightsky.lore.Pav.fact.3": "From 40°N the peacock never rises.",
+
+	"realnightsky.lore.Peg.fact.1": "The Great Square is huge but nearly empty: on an ordinary night you can count only a few faint stars inside it.",
+	"realnightsky.lore.Peg.fact.2": "51 Pegasi b, found in 1995, was the first planet discovered around a Sun-like star. Its discoverers won the 2019 Nobel Prize in Physics.",
+	"realnightsky.lore.Peg.fact.3": "M15, at the horse's nose, is one of the most tightly packed globular clusters known.",
+
+	"realnightsky.lore.Phe.fact.1": "Ankaa, the phoenix's brightest star, is an orange giant about 85 light-years away.",
+	"realnightsky.lore.Phe.fact.2": "Far behind it lies the Phoenix Cluster, whose central galaxy is forming new stars at a furious rate.",
+	"realnightsky.lore.Phe.fact.3": "From 40°N only the top of the phoenix ever rises.",
+
+	"realnightsky.lore.Pic.fact.1": "In 2008 astronomers photographed a giant planet circling Beta Pictoris, one of the first planets ever seen directly.",
+	"realnightsky.lore.Pic.fact.2": "Kapteyn's Star, a very old red dwarf 13 light-years away, lies here. It's one of the fastest-moving stars across our sky.",
+	"realnightsky.lore.Pic.fact.3": "Lacaille called it the painter's easel; the name was later shortened to Pictor, \"the painter\".",
+
+	"realnightsky.lore.PsA.fact.1": "Lacaille 9352, a red dwarf only about 10.7 light-years away, lies in the Southern Fish.",
+	"realnightsky.lore.PsA.fact.2": "Fomalhaut is about 25 light-years away, one of the closer bright stars.",
+
+	"realnightsky.lore.Psc.fact.1": "The Circlet, a small ring of stars below the Great Square of Pegasus, marks the western fish.",
+	"realnightsky.lore.Psc.fact.2": "The point where the Sun crosses the celestial equator in March now lies in Pisces.",
+	"realnightsky.lore.Psc.fact.3": "M74, the Phantom Galaxy, is a spiral seen face-on: beautiful in photos, famously hard to see by eye.",
+	"realnightsky.lore.Psc.fact.4": "Van Maanen's Star, one of the closest white dwarfs, about 14 light-years away, is in Pisces.",
+
+	"realnightsky.lore.Pup.fact.1": "Naos, Zeta Puppis, is one of the hottest and most luminous stars you can see with your eyes alone.",
+	"realnightsky.lore.Pup.fact.2": "M46 and M47 are a pair of star clusters side by side in the winter Milky Way.",
+	"realnightsky.lore.Pup.fact.3": "Puppis is the biggest of the three pieces of the old ship Argo.",
+
+	"realnightsky.lore.Pyx.fact.1": "T Pyxidis is a nova that has erupted again and again, most recently in 2011.",
+	"realnightsky.lore.Pyx.fact.2": "Pyxis lies in the Milky Way next to Puppis, low in the south from northern lands.",
+
+	"realnightsky.lore.Ret.fact.1": "Zeta Reticuli, a pair of Sun-like stars about 39 light-years away, became famous through UFO stories in the 1960s.",
+	"realnightsky.lore.Ret.fact.2": "It's small, but its stars make a neat little diamond.",
+
+	"realnightsky.lore.Scl.fact.1": "The Sculptor Galaxy, NGC 253, is one of the brightest galaxies in the sky, about 11 million light-years away.",
+	"realnightsky.lore.Scl.fact.2": "The Sculptor Dwarf, a tiny galaxy circling ours, was the first galaxy of its kind ever found, in 1937.",
+
+	"realnightsky.lore.Sct.fact.1": "The Scutum Star Cloud is one of the brightest patches of the Milky Way, so bright it looks like a small cloud of its own.",
+	"realnightsky.lore.Sct.fact.2": "UY Scuti, a red supergiant here, is among the largest stars known.",
+	"realnightsky.lore.Sct.fact.3": "The Wild Duck Cluster got its name because its brightest stars make a V, like ducks flying in formation.",
+
+	"realnightsky.lore.Ser.fact.1": "The Eagle Nebula, M16, in the serpent's tail, holds the Pillars of Creation: towers of gas where new stars are forming.",
+	"realnightsky.lore.Ser.fact.2": "M5, in the serpent's head, is one of the oldest globular clusters, about 13 billion years old.",
+	"realnightsky.lore.Ser.fact.3": "Seyfert's Sextet, a knot of galaxies in the serpent's head, isn't really six: one is a galaxy far behind, and another is just a tail of stars.",
+
+	"realnightsky.lore.Sex.fact.1": "The Spindle Galaxy, NGC 3115, is a lens-shaped galaxy seen edge-on, with a giant black hole at its center.",
+	"realnightsky.lore.Sex.fact.2": "Sextans lies on the celestial equator, just south of Regulus in Leo.",
+
+	"realnightsky.lore.Sge.fact.1": "M71, in the arrow's shaft, puzzled astronomers for decades: it's a globular cluster that looks like a loose open cluster.",
+	"realnightsky.lore.Sge.fact.2": "WR 124, a fierce hot star here, is wrapped in clumps of gas it has thrown off, photographed by the James Webb Space Telescope in 2023.",
+
+	"realnightsky.lore.Sgr.story.2": "In Chinese astronomy six of the archer's stars form the Southern Dipper, which was believed to keep the record of every person's lifespan.",
+	"realnightsky.lore.Sgr.fact.1": "The Teapot's spout points to the center of our galaxy, and the Milky Way rising above it looks like steam.",
+	"realnightsky.lore.Sgr.fact.2": "The Lagoon and Trifid nebulae sit just above the spout, both within reach of a spyglass.",
+	"realnightsky.lore.Sgr.fact.3": "The black hole at our galaxy's center weighs about four million Suns. Its first picture was released in 2022.",
+	"realnightsky.lore.Sgr.fact.4": "Sagittarius holds more Messier objects than any other constellation: fifteen.",
+
+	"realnightsky.lore.Tel.fact.1": "Alpha Telescopii, its brightest star, is a hot blue star a few hundred light-years away.",
+	"realnightsky.lore.Tel.fact.2": "HR 6819, a pair of stars here, was once said to hide the closest black hole to Earth. Later studies found none.",
+
+	"realnightsky.lore.TrA.fact.1": "Its three bright stars make an almost perfect triangle, much easier to spot than the northern Triangulum.",
+	"realnightsky.lore.TrA.fact.2": "Atria, its brightest star, is an orange giant about 390 light-years away.",
+	"realnightsky.lore.TrA.fact.3": "From 40°N it never rises.",
+
+	"realnightsky.lore.Tri.fact.1": "The Triangulum Galaxy is the third-largest member of our Local Group, after Andromeda and the Milky Way.",
+	"realnightsky.lore.Tri.fact.2": "On very dark nights some sharp-eyed observers can glimpse it with no help at all: perhaps the farthest thing the eye can see.",
+	"realnightsky.lore.Tri.fact.3": "The thin triangle sits between Andromeda and Aries.",
+
+	"realnightsky.lore.Tuc.fact.1": "47 Tucanae is the second-brightest globular cluster after Omega Centauri: millions of stars in a ball.",
+	"realnightsky.lore.Tuc.fact.2": "The Small Magellanic Cloud is about 200,000 light-years away.",
+	"realnightsky.lore.Tuc.fact.3": "From 40°N the toucan never rises.",
+
+	"realnightsky.lore.UMi.story.2": "Many Inuit call Polaris Nuuttuittuq, \"the one that never moves\".",
+	"realnightsky.lore.UMi.fact.1": "Kochab and Pherkad, the two stars at the end of the bowl, are the Guardians of the Pole: they circle Polaris like sentries.",
+	"realnightsky.lore.UMi.fact.2": "About 3,000 years ago Kochab was closer to the pole than Polaris, and served sailors as a northern guide.",
+	"realnightsky.lore.UMi.fact.3": "Most of the Little Dipper is faint: from a town you may only see Polaris, Kochab and Pherkad.",
+	"realnightsky.lore.UMi.fact.4": "In Real Night Sky, Polaris stands as high above the horizon as the latitude in the settings. Change it and watch the North Star climb or sink.",
+
+	"realnightsky.lore.Vel.fact.1": "The Vela Pulsar, the spinning core left by that explosion, turns about eleven times a second.",
+	"realnightsky.lore.Vel.fact.2": "Gamma Velorum holds the brightest Wolf-Rayet star in the sky: a hot, heavy star blowing away its outer layers.",
+	"realnightsky.lore.Vel.fact.3": "The Eight-Burst Nebula, a dying star's shell, was one of the first pictures from the James Webb Space Telescope in 2022.",
+
+	"realnightsky.lore.Vir.story.2": "In ancient Mesopotamia, Spica was \"the furrow\", part of a figure holding an ear of barley: a sign of the harvest.",
+	"realnightsky.lore.Vir.fact.1": "M87, in the Virgo Cluster, holds the first black hole ever photographed, shown to the world in 2019.",
+	"realnightsky.lore.Vir.fact.2": "The Sombrero Galaxy looks like a wide-brimmed hat: a bright bulge crossed by a dark lane of dust.",
+	"realnightsky.lore.Vir.fact.3": "3C 273, the first quasar identified, in 1963, lies in Virgo. Its light has traveled about 2.4 billion years.",
+	"realnightsky.lore.Vir.fact.4": "The Virgo Cluster, about 54 million light-years away, is the heart of the great swarm of galaxies our own group belongs to.",
+
+	"realnightsky.lore.Vol.fact.1": "Volans sits in the far south, between Carina and the Large Magellanic Cloud.",
+	"realnightsky.lore.Vol.fact.2": "Gamma Volantis is a pretty gold-and-white double star for a small telescope.",
+
+	"realnightsky.lore.Vul.fact.1": "Brocchi's Cluster, the Coathanger, is a group of stars that looks just like an upside-down coat hanger.",
+	"realnightsky.lore.Vul.fact.2": "The first pulsar ever found, by Jocelyn Bell Burnell in 1967, lies in Vulpecula.",
+	"realnightsky.lore.Vul.fact.3": "The little fox runs along the Milky Way inside the Summer Triangle."
+}

@@ -1,0 +1,161 @@
+{
+	"_note": "Batch 7d (Phase 16, 2026-11-27): Stories and facts for Caldwell 31-61. Written by us (MIT). Distances match deep_sky.tsv.",
+	"realnightsky.about.dso.c31": "The star at the heart of the Flaming Star Nebula is a runaway. AE Aurigae was born in the busy star nurseries of Orion. About two and a half million years ago a close encounter between stars there flung it out at about 100 km per second. Another star, Mu Columbae, was thrown the opposite way, and the two are still racing apart.\n\nAE Aurigae is just passing through this cloud, but it's hot enough to light it up. Its ultraviolet light makes the hydrogen glow red in streamers that look like flames, and dust near the star reflects its light in blue.\n\nIt's about 1,500 light-years away in Auriga.",
+	"realnightsky.dso.c31.fact.1": "Its star, AE Aurigae, is a runaway thrown out of Orion about 2.5 million years ago.",
+	"realnightsky.dso.c31.fact.2": "Mu Columbae was flung the other way in the same encounter; the two are racing apart.",
+	"realnightsky.dso.c31.fact.3": "The star wasn't born here: it's just passing through and lighting up the cloud.",
+	"realnightsky.dso.c31.fact.4": "Red streamers are glowing hydrogen; the blue near the star is dust reflecting its light.",
+
+	"realnightsky.about.dso.c32": "Seen edge-on and a little wedge-shaped, thick at one end and thin at the other, NGC 4631 looks like a whale or a herring swimming through Canes Venatici. Beside it floats a little companion, NGC 4627, the whale's calf.\n\nThe Whale is bursting with new stars along its middle. Their winds and exploding stars blow hot gas far out of the disk, and X-ray telescopes see a huge halo of it around the galaxy.\n\nIt's about 30 million light-years away. William Herschel found it in 1787.",
+	"realnightsky.dso.c32.fact.1": "Its wedge shape looks like a whale; the small galaxy NGC 4627 beside it is the 'calf'.",
+	"realnightsky.dso.c32.fact.2": "Star birth along its middle blows hot gas into a huge halo seen in X-rays.",
+	"realnightsky.dso.c32.fact.3": "It's about 30 million light-years away. William Herschel found it in 1787.",
+
+	"realnightsky.about.dso.c33": "Ten to twenty thousand years ago a star in Cygnus exploded. Its blast is still racing outward, and where it hits gas, the gas glows: the Veil Nebula, a loop about six full Moons wide. The Eastern Veil is one side of the loop, a bright, braided arc that splits into strands at its southern end, NGC 6995.\n\nWilliam Herschel found both sides in 1784. Between them lies a faint wedge of filaments called Pickering's Triangle. Williamina Fleming found it in 1904 on photographs at Harvard, but it was named after her boss, Edward Pickering.\n\nThe colors tell the story of the shock: red where hydrogen glows, blue-green where oxygen does, along the leading edge.",
+	"realnightsky.dso.c33.fact.1": "It's one side of the Veil, the expanding wreck of a star that exploded 10,000 to 20,000 years ago.",
+	"realnightsky.dso.c33.fact.2": "Pickering's Triangle, between the two sides, was found by Williamina Fleming in 1904, but named after her boss.",
+	"realnightsky.dso.c33.fact.3": "Blue-green oxygen glows on the leading edge of the shock, red hydrogen behind it.",
+	"realnightsky.dso.c33.fact.4": "It's about 2,400 light-years away; the whole loop is about six full Moons wide.",
+
+	"realnightsky.about.dso.c34": "The Western Veil is the other side of the Veil Nebula, the loop left by a star that exploded in Cygnus 10,000 to 20,000 years ago. It's a long, thin streamer, nicknamed the Witch's Broom.\n\nRight on top of it sits the star 52 Cygni, bright enough to see with your eyes alone. It has nothing to do with the nebula: it's only about 200 light-years away, more than ten times closer, and just happens to line up.\n\nThe blast wave is still moving at hundreds of kilometers per second. Photographs taken decades apart show the filaments creeping outward.",
+	"realnightsky.dso.c34.fact.1": "The bright star 52 Cygni sits on it but is only about 200 light-years away: a chance line-up.",
+	"realnightsky.dso.c34.fact.2": "Its nickname is the Witch's Broom.",
+	"realnightsky.dso.c34.fact.3": "Photos taken decades apart show its filaments moving outward.",
+	"realnightsky.dso.c34.fact.4": "William Herschel found it in 1784, the same year as the Eastern Veil.",
+
+	"realnightsky.about.dso.c35": "The Coma Cluster is one of the biggest gatherings of galaxies near us, more than a thousand of them about 320 million light-years away. NGC 4889 is the brightest of them all, a giant elliptical galaxy at the cluster's center.\n\nIn 2011 astronomers weighed the black hole at its heart: about 20 billion times the mass of the Sun, one of the biggest known.\n\nThe Coma Cluster is also where, in 1933, Fritz Zwicky noticed galaxies moving far too fast for the visible matter to hold them together. He called the missing mass 'dark matter'.",
+	"realnightsky.dso.c35.fact.1": "Its central black hole weighs about 20 billion Suns, one of the biggest known.",
+	"realnightsky.dso.c35.fact.2": "It's the brightest galaxy in the Coma Cluster, about 320 million light-years away.",
+	"realnightsky.dso.c35.fact.3": "In the Coma Cluster, Fritz Zwicky first noticed dark matter in 1933.",
+
+	"realnightsky.about.dso.c36": "NGC 4559 is a loose, patchy spiral galaxy in Coma Berenices, tilted so we see it at an angle. Its arms are speckled with pink nebulae and blue clusters of new stars.\n\nIt's about 25 million light-years away. X-ray telescopes have found an 'ultraluminous' source in it: probably a black hole swallowing gas from a companion star.\n\nWilliam Herschel found it in 1785.",
+	"realnightsky.dso.c36.fact.1": "Its patchy arms are full of young star clusters and glowing gas.",
+	"realnightsky.dso.c36.fact.2": "It holds a very bright X-ray source, probably a black hole feeding on a companion star.",
+	"realnightsky.dso.c36.fact.3": "It's about 25 million light-years away. William Herschel found it in 1785.",
+
+	"realnightsky.about.dso.c37": "Caldwell 37 comes with a catalogue mystery. Patrick Moore listed NGC 6885, a loose cluster of stars around 20 Vulpeculae. But 19th-century observers described the same patch of sky twice, as NGC 6882 and NGC 6885, and astronomers still argue about which number belongs to which group of stars.\n\nWhatever its name, it's a scattering of bright stars in Vulpecula, the Little Fox, about 1,950 light-years away, not far from the Dumbbell Nebula.\n\nIt's best in binoculars or a small telescope at low power.",
+	"realnightsky.dso.c37.fact.1": "NGC 6882 and NGC 6885 seem to be two descriptions of the same cluster.",
+	"realnightsky.dso.c37.fact.2": "It's in Vulpecula, the Little Fox, near the Dumbbell Nebula.",
+	"realnightsky.dso.c37.fact.3": "It's about 1,950 light-years away.",
+
+	"realnightsky.about.dso.c38": "The Needle Galaxy is one of the most famous edge-on galaxies in the sky: a long, thin silver line with a bulge in the middle and a dark lane of dust running its whole length.\n\nIt's about 38 million light-years away in Coma Berenices, and bigger than the Milky Way. Infrared images show that its 'bulge' is really a bar of stars seen end-on, like our own galaxy's.\n\nWilliam Herschel found it in 1785. In a telescope it's a thin streak about a third of the Moon's width long.",
+	"realnightsky.dso.c38.fact.1": "Seen exactly edge-on: a thin line with a bulge and a dark lane of dust.",
+	"realnightsky.dso.c38.fact.2": "Its middle is a bar of stars seen end-on, like the Milky Way's.",
+	"realnightsky.dso.c38.fact.3": "It's about 38 million light-years away. William Herschel found it in 1785.",
+
+	"realnightsky.about.dso.c39": "In a telescope this little nebula in Gemini looks like a face peering out of a fur-lined hood, which is why it was nicknamed the Eskimo Nebula. Today it's often called the Clown-face Nebula.\n\nThe 'face' is a bubble of gas around a dying star; the 'hood' is a ring of comet-shaped filaments farther out, where the star's fast wind runs into slower gas it shed earlier. Hubble photographed it in 2000.\n\nWilliam Herschel found it in 1787. It's the shed outer layers of a Sun-like star, glowing in the ultraviolet light of the hot core left behind.",
+	"realnightsky.dso.c39.fact.1": "It looks like a face in a fur hood: the Eskimo, or Clown-face, Nebula.",
+	"realnightsky.dso.c39.fact.2": "The 'hood' is a ring of comet-shaped filaments where fast and slow gas collide.",
+	"realnightsky.dso.c39.fact.3": "William Herschel found it in 1787. Hubble photographed it in 2000.",
+
+	"realnightsky.about.dso.c40": "NGC 3626 is a lens-shaped galaxy in Leo with a secret: its gas goes the wrong way. Its stars orbit one way, while a disk of gas inside it orbits the other.\n\nThat gas can't have formed there. It probably came from a small galaxy that NGC 3626 swallowed, one that happened to be moving the opposite way.\n\nIt's about 75 million light-years away. William Herschel found it in 1784.",
+	"realnightsky.dso.c40.fact.1": "Its gas orbits the opposite way to its stars: probably stolen from a swallowed galaxy.",
+	"realnightsky.dso.c40.fact.2": "It's a lens-shaped galaxy: a disk, but no spiral arms.",
+	"realnightsky.dso.c40.fact.3": "It's about 75 million light-years away.",
+
+	"realnightsky.about.dso.c42": "NGC 7006 is one of the most remote globular clusters of the Milky Way, about 134,000 light-years away in Delphinus. In a telescope it's a small, faint, round glow that never breaks into stars.\n\nIts orbit is a long, stretched loop that takes it far out into the halo and back. Clusters on orbits like that may not have been born in the Milky Way at all: they may have been captured from small galaxies our galaxy swallowed long ago.\n\nWilliam Herschel found it in 1784.",
+	"realnightsky.dso.c42.fact.1": "It's about 134,000 light-years away, one of the farthest globulars from us.",
+	"realnightsky.dso.c42.fact.2": "Its long, stretched orbit hints it was captured from a small galaxy long ago.",
+	"realnightsky.dso.c42.fact.3": "William Herschel found it in 1784.",
+
+	"realnightsky.about.dso.c43": "NGC 7814 is nicknamed the Little Sombrero: a galaxy seen edge-on, with a big, bright bulge of old stars and a thin, dark lane of dust across it, like the Sombrero Galaxy in Virgo.\n\nIt's about 40 million light-years away in Pegasus. Its bulge is so big compared with its disk that the disk looks like a ring around a ball.\n\nWilliam Herschel found it in 1784.",
+	"realnightsky.dso.c43.fact.1": "The Little Sombrero: a big bulge crossed by a thin dark lane, like the Sombrero Galaxy (M104).",
+	"realnightsky.dso.c43.fact.2": "It's about 40 million light-years away in Pegasus.",
+	"realnightsky.dso.c43.fact.3": "William Herschel found it in 1784.",
+
+	"realnightsky.about.dso.c44": "NGC 7479 is a barred spiral in Pegasus with a long, straight bar and two lopsided arms that make it look like a backwards letter S. It's sometimes called the Superman Galaxy, after the shape of the logo.\n\nRadio telescopes found a surprise: jets from its core curve the opposite way to its arms. That, and its lopsided shape, suggest it recently swallowed a smaller galaxy.\n\nIt's about 105 million light-years away. Two supernovae have been seen in it, in 1990 and 2009.",
+	"realnightsky.dso.c44.fact.1": "Its radio jets curve the opposite way to its spiral arms.",
+	"realnightsky.dso.c44.fact.2": "Its lopsided shape suggests it recently merged with a smaller galaxy.",
+	"realnightsky.dso.c44.fact.3": "It's about 105 million light-years away in Pegasus.",
+
+	"realnightsky.about.dso.c45": "NGC 5248 is a grand-design spiral in Boötes, with two neat arms. Hubble found a second, tiny spiral in its middle: a ring of new stars and nebulae around its core, fed by gas flowing in along the arms.\n\nIt's about 69 million light-years away.\n\nWilliam Herschel found it in 1784.",
+	"realnightsky.dso.c45.fact.1": "It has a ring of new stars right around its core, fed by gas flowing in.",
+	"realnightsky.dso.c45.fact.2": "It's a grand-design spiral: two clean, well-defined arms.",
+	"realnightsky.dso.c45.fact.3": "It's about 69 million light-years away in Boötes.",
+
+	"realnightsky.about.dso.c46": "This little fan of dust in Monoceros changes shape from week to week. It's lit by a young star, R Monocerotis, at the fan's tip, and clumps of dust drifting close to the star throw moving shadows across the cloud, like hands in front of a torch.\n\nA young Edwin Hubble studied it in 1916, years before he proved that other galaxies exist. In 1949, when the giant 200-inch telescope on Palomar Mountain was finished, its first official photograph was of this nebula, and Hubble was the one at the telescope.\n\nThe star at its heart is so young that it's still wrapped in its birth cloud: a glimpse of what our Sun may have looked like 4.6 billion years ago.",
+	"realnightsky.dso.c46.fact.1": "It changes shape over weeks: dust near its star casts moving shadows across it.",
+	"realnightsky.dso.c46.fact.2": "It was the first official target of the 200-inch Palomar telescope, in 1949, photographed by Edwin Hubble.",
+	"realnightsky.dso.c46.fact.3": "Its star, R Monocerotis, is a newborn star still wrapped in its birth cloud.",
+	"realnightsky.dso.c46.fact.4": "William Herschel found it in 1783.",
+
+	"realnightsky.about.dso.c47": "NGC 6934 is a globular cluster in Delphinus, a ball of about a hundred thousand old stars about 51,000 light-years away.\n\nIt holds dozens of RR Lyrae stars, old giants that pulse in brightness every half day or so. Because their true brightness is known, they work as distance markers: astronomers used stars like these to measure the size of the Milky Way.\n\nWilliam Herschel found it in 1785.",
+	"realnightsky.dso.c47.fact.1": "It holds dozens of RR Lyrae stars, which pulse in brightness about every half day.",
+	"realnightsky.dso.c47.fact.2": "Stars like these are distance markers; they helped measure the Milky Way.",
+	"realnightsky.dso.c47.fact.3": "It's about 51,000 light-years away. William Herschel found it in 1785.",
+
+	"realnightsky.about.dso.c48": "NGC 2775 is an unusual spiral in Cancer: a big, smooth, featureless middle surrounded by a ring of tightly wound, patchy arms. Almost all of its star formation happens out in that ring.\n\nIt's about 67 million light-years away. Its smooth center is made of old stars, with no gas left to make new ones.\n\nWilliam Herschel found it in 1783.",
+	"realnightsky.dso.c48.fact.1": "A smooth, featureless middle inside a ring of short, patchy arms.",
+	"realnightsky.dso.c48.fact.2": "New stars form only in its outer ring.",
+	"realnightsky.dso.c48.fact.3": "It's about 67 million light-years away. William Herschel found it in 1783.",
+
+	"realnightsky.about.dso.c49": "The Rosette Nebula is a wreath of glowing gas about 130 light-years across in Monoceros, with a hollow in the middle. In the hollow sits the star cluster NGC 2244, whose hot young stars carved it out: their light and winds pushed the gas outward into a ring.\n\nThe Rosette is so big and faint that 19th-century observers saw it in pieces and catalogued each part separately, which is why it has several NGC numbers (2237, 2238, 2239 and 2246).\n\nIn photographs it's a deep red rose. Through a small telescope it's a faint ring around a bright cluster, best on a very dark night.",
+	"realnightsky.dso.c49.fact.1": "Its hollow was blown out by the young stars of the cluster NGC 2244 in the middle.",
+	"realnightsky.dso.c49.fact.2": "It has four NGC numbers because early observers catalogued its parts separately.",
+	"realnightsky.dso.c49.fact.3": "It's about 130 light-years across and 5,200 light-years away.",
+	"realnightsky.dso.c49.fact.4": "It's about two and a half full Moons wide, but faint: a dark sky makes all the difference.",
+
+	"realnightsky.about.dso.c50": "NGC 2244 is the young star cluster at the heart of the Rosette Nebula, visible to the eye on a dark night. John Flamsteed noted it around 1690.\n\nIts brightest stars are hot, blue giants, only a few million years old. Their ultraviolet light makes the Rosette glow, and their winds blew the hollow it sits in.\n\nThe brightest star in the field, 12 Monocerotis, isn't a member: it's much closer to us and just lines up.",
+	"realnightsky.dso.c50.fact.1": "Its hot young stars light the Rosette Nebula and carved out its hollow.",
+	"realnightsky.dso.c50.fact.2": "It's only a few million years old.",
+	"realnightsky.dso.c50.fact.3": "Its brightest star, 12 Monocerotis, is a foreground star, not a member.",
+	"realnightsky.dso.c50.fact.4": "John Flamsteed noted it around 1690.",
+
+	"realnightsky.about.dso.c51": "IC 1613 is a small, faint galaxy in Cetus, one of the Milky Way's neighbors in the Local Group, about 2.4 million light-years away. Max Wolf found it on photographs in 1906.\n\nIt's almost free of dust, so we see its stars clearly. That made it a perfect place for Walter Baade and others to study its Cepheid variable stars, which helped pin down the distances to galaxies.\n\nIt has made stars slowly and steadily for billions of years, and it's been left alone by bigger galaxies: a quiet backwater of the Local Group.",
+	"realnightsky.dso.c51.fact.1": "It's almost free of dust, so its stars can be studied clearly.",
+	"realnightsky.dso.c51.fact.2": "Its Cepheid variables helped measure distances to galaxies.",
+	"realnightsky.dso.c51.fact.3": "It's in the Local Group, about 2.4 million light-years away. Max Wolf found it in 1906.",
+
+	"realnightsky.about.dso.c52": "NGC 4697 is a bright elliptical galaxy in Virgo, a smooth oval of old stars about 40 million light-years away.\n\nAstronomers have used hundreds of planetary nebulae in it as tiny beacons. Each glows in a few sharp colors, so their speeds are easy to measure, and those speeds show how much mass, including dark matter, holds the galaxy together.\n\nWilliam Herschel found it in 1784.",
+	"realnightsky.dso.c52.fact.1": "Hundreds of planetary nebulae in it were used as beacons to weigh it.",
+	"realnightsky.dso.c52.fact.2": "It's a smooth elliptical galaxy of old stars.",
+	"realnightsky.dso.c52.fact.3": "It's about 40 million light-years away. William Herschel found it in 1784.",
+
+	"realnightsky.about.dso.c53": "NGC 3115 is a lens-shaped galaxy seen edge-on in Sextans, so it looks like a spindle: bright in the middle and tapering to points. It's nicknamed the Spindle Galaxy, like M102.\n\nAt its center is a black hole of about a billion Suns, the nearest black hole that big that we know of. In 2011 the Chandra X-ray telescope saw hot gas being pulled toward it, one of the clearest views yet of a giant black hole feeding.\n\nIt's about 32 million light-years away. William Herschel found it in 1787.",
+	"realnightsky.dso.c53.fact.1": "Its central black hole weighs about a billion Suns: the nearest one that big known.",
+	"realnightsky.dso.c53.fact.2": "In 2011 Chandra saw hot gas being pulled into that black hole.",
+	"realnightsky.dso.c53.fact.3": "Edge-on and lens-shaped, it's nicknamed the Spindle Galaxy.",
+	"realnightsky.dso.c53.fact.4": "It's about 32 million light-years away.",
+
+	"realnightsky.about.dso.c54": "NGC 2506 is a rich, old open cluster in Monoceros, about 2 billion years old and 10,000 light-years away.\n\nIt's full of blue stragglers: stars that look too young and too blue for a cluster this old. They're probably the result of two stars merging, or of one star feeding on its partner.\n\nBecause it's old and its stars all formed at once, it's used to test how stars like the Sun age. William Herschel found it in 1791.",
+	"realnightsky.dso.c54.fact.1": "It's about 2 billion years old: very old for an open cluster.",
+	"realnightsky.dso.c54.fact.2": "It's rich in blue stragglers, stars rejuvenated by merging or feeding on a partner.",
+	"realnightsky.dso.c54.fact.3": "It's about 10,000 light-years away. William Herschel found it in 1791.",
+
+	"realnightsky.about.dso.c55": "In a small telescope the Saturn Nebula is a little greenish oval. Larger telescopes show thin extensions sticking out of both ends, like Saturn's rings seen edge-on, and Lord Rosse gave it its name in the 1840s.\n\nIt's a planetary nebula, the shed outer layers of a dying Sun-like star. The 'rings' are really two jets of faster gas shot out of its poles, ending in glowing knots.\n\nWilliam Herschel found it in 1782, one of the first planetary nebulae he discovered.",
+	"realnightsky.dso.c55.fact.1": "Lord Rosse named it in the 1840s: its two jets look like Saturn's rings seen edge-on.",
+	"realnightsky.dso.c55.fact.2": "Its 'rings' are jets of gas shot out of its poles, ending in glowing knots.",
+	"realnightsky.dso.c55.fact.3": "William Herschel found it in 1782.",
+
+	"realnightsky.about.dso.c56": "NGC 246 is a faint, patchy ring of gas in Cetus, nicknamed the Skull Nebula for the dark holes in it that look like eye sockets.\n\nIn 2014 a team using the Very Large Telescope in Chile found that its central star isn't alone. It's part of a triple system: two more stars orbit close by. Most planetary nebulae have one star at their heart.\n\nIt's about 1,600 light-years away. William Herschel found it in 1785.",
+	"realnightsky.dso.c56.fact.1": "Its central star is part of a triple-star system, found in 2014.",
+	"realnightsky.dso.c56.fact.2": "Dark patches in its ring look like eye sockets: the Skull Nebula.",
+	"realnightsky.dso.c56.fact.3": "It's about 1,600 light-years away. William Herschel found it in 1785.",
+
+	"realnightsky.about.dso.c57": "In 1884 the American astronomer E. E. Barnard found a faint, misty patch in Sagittarius with a 5-inch telescope. Barnard was famous for his keen eyes: he also found Jupiter's moon Amalthea and the fastest-moving star in the sky.\n\nForty years later Edwin Hubble studied it with a far bigger telescope. In 1925 he showed, from its Cepheid variable stars, that it lies far beyond the Milky Way: one of the first objects proven to be another galaxy.\n\nBarnard's Galaxy is a small irregular galaxy in the Local Group, about 1.6 million light-years away, with a bar of stars and pink nebulae where new stars form.",
+	"realnightsky.dso.c57.fact.1": "E. E. Barnard found it in 1884 with a 5-inch telescope.",
+	"realnightsky.dso.c57.fact.2": "In 1925 Edwin Hubble showed it's far beyond the Milky Way: one of the first proven galaxies.",
+	"realnightsky.dso.c57.fact.3": "It's a small irregular galaxy in the Local Group, about 1.6 million light-years away.",
+	"realnightsky.dso.c57.fact.4": "It has a bar of stars and pink nebulae where new stars are forming.",
+
+	"realnightsky.about.dso.c58": "This cluster is named after the woman who found it. Caroline Herschel came to England in 1772 to keep house for her brother William, and ended up one of the great astronomers of her age. In 1783, sweeping the sky with a small telescope he built for her, she found this rich cluster in Canis Major.\n\nShe went on to find eight comets and many nebulae, and in 1787 King George III gave her a salary as William's assistant. That made her the first woman paid to be a scientist.\n\nNGC 2360 is about 3,700 light-years away: a sprinkle of faint stars, beautiful in a small telescope.",
+	"realnightsky.dso.c58.fact.1": "Caroline Herschel found it in 1783.",
+	"realnightsky.dso.c58.fact.2": "In 1787 she became the first woman paid to do science, as her brother William's assistant.",
+	"realnightsky.dso.c58.fact.3": "She discovered eight comets.",
+	"realnightsky.dso.c58.fact.4": "It's about 3,700 light-years away in Canis Major.",
+
+	"realnightsky.about.dso.c59": "Through a telescope this planetary nebula in Hydra looks like a pale blue-green disk about the size of Jupiter, hence the name Ghost of Jupiter.\n\nIt's the shed outer layers of a dying Sun-like star: a bright inner shell inside a fainter outer one, with a hot white dwarf in the middle. Hubble photographs show small, fast knots of gas at its two ends.\n\nWilliam Herschel found it in 1785.",
+	"realnightsky.dso.c59.fact.1": "It looks about the size of Jupiter's disk: the Ghost of Jupiter.",
+	"realnightsky.dso.c59.fact.2": "It has a bright inner shell inside a fainter outer one.",
+	"realnightsky.dso.c59.fact.3": "William Herschel found it in 1785.",
+
+	"realnightsky.about.dso.c60": "The Antennae are two galaxies in the middle of a crash, about 70 million light-years away in Corvus. Hundreds of millions of years ago they passed close, and gravity flung out two long streams of stars that look like an insect's antennae.\n\nWhere their gas clouds collide, stars are being born in huge numbers: Hubble found over a thousand young star clusters, some of which may become new globular clusters.\n\nIn a few hundred million years the two will merge into one big elliptical galaxy. It's a preview of what may happen to the Milky Way and the Andromeda Galaxy billions of years from now.",
+	"realnightsky.dso.c60.fact.1": "Two galaxies colliding: gravity flung out two long tails, the 'antennae'.",
+	"realnightsky.dso.c60.fact.2": "The crash has set off a burst of star formation: over a thousand young clusters.",
+	"realnightsky.dso.c60.fact.3": "They'll merge into one elliptical galaxy, like the Milky Way and Andromeda may one day.",
+	"realnightsky.dso.c60.fact.4": "William Herschel found them in 1785.",
+
+	"realnightsky.about.dso.c61": "NGC 4039 is the southern half of the Antennae, the pair of colliding galaxies in Corvus. It's Caldwell 61, while its partner NGC 4038 is Caldwell 60.\n\nThe two disks overlap in the sky and in space: where their gas clouds crash together, between the two cores, is where new stars form fastest.\n\nIts tail, the southern 'antenna', stretches far to the south.",
+	"realnightsky.dso.c61.fact.1": "The southern of the two Antennae galaxies; NGC 4038 is the other.",
+	"realnightsky.dso.c61.fact.2": "The most new stars form where its disk overlaps its partner's."
+}

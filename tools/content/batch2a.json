@@ -1,0 +1,109 @@
+{
+	"_comment": "Phase 10 content, batch 2a: constellations Antlia to Crater (2026-11-26).",
+
+	"realnightsky.lore.Ant.fact.1": "It sits in a dim stretch of the southern spring sky, between Hydra and the remains of the ship Argo.",
+	"realnightsky.lore.Ant.fact.2": "Its brightest star, Alpha Antliae, is an orange giant of only magnitude 4.3.",
+	"realnightsky.lore.Ant.fact.3": "Far behind it lies the Antlia Cluster, a crowd of galaxies about 130 million light-years away.",
+
+	"realnightsky.lore.Aps.fact.1": "Apus lies close to the south pole of the sky, so from far-southern places it never sets.",
+	"realnightsky.lore.Aps.fact.2": "It's one of twelve constellations made from the star notes of Dutch navigators Keyser and de Houtman in the 1590s.",
+	"realnightsky.lore.Aps.fact.3": "Real birds of paradise live in New Guinea and nearby islands, where the males dance to show off their feathers.",
+
+	"realnightsky.lore.Aql.story.2": "In Chinese tradition Altair and the two stars beside it are the Cowherd carrying his two children in baskets on a shoulder pole, hurrying after the Weaver Girl.",
+	"realnightsky.lore.Aql.fact.1": "Altair is flanked by two fainter stars, Tarazed and Alshain, making a short line that's easy to spot.",
+	"realnightsky.lore.Aql.fact.2": "Eta Aquilae brightens and dims every 7.2 days. It was one of the first pulsing stars of its kind to be noticed, in 1784.",
+	"realnightsky.lore.Aql.fact.3": "The Milky Way runs through the eagle, and the dark dust of the Great Rift passes just beside Altair.",
+
+	"realnightsky.lore.Aqr.story.2": "The Babylonians called this region \"the Great One\": a god pouring water from a jar, linked with winter rains and floods.",
+	"realnightsky.lore.Aqr.fact.1": "Look for the Water Jar: a small Y of four stars marking where the water begins to pour.",
+	"realnightsky.lore.Aqr.fact.2": "The Helix Nebula here, about 650 light-years away, is one of the closest of the glowing shells that dying stars leave behind.",
+	"realnightsky.lore.Aqr.fact.3": "The Eta Aquariid meteors each May are dust shed by Halley's Comet.",
+
+	"realnightsky.lore.Ara.fact.1": "From 40°N most of the altar never rises; it sits low in the south below the scorpion's tail.",
+	"realnightsky.lore.Ara.fact.2": "Mu Arae, a Sun-like star here, has at least four planets.",
+	"realnightsky.lore.Ara.fact.3": "NGC 6397, about 7,800 light-years away, is one of the closest globular clusters to us.",
+
+	"realnightsky.lore.Ari.fact.1": "Earth's slow wobble has moved the spring point out of Aries and into Pisces, but astronomers kept the old name.",
+	"realnightsky.lore.Ari.fact.2": "Its three main stars, Hamal, Sheratan and Mesarthim, make a short bent line below Andromeda.",
+	"realnightsky.lore.Ari.fact.3": "Hamal, the brightest, is an orange giant with a planet of its own.",
+
+	"realnightsky.lore.Aur.story.2": "In Chinese astronomy, five of Auriga's bright stars were the Five Chariots, carriages of the heavenly emperors.",
+	"realnightsky.lore.Aur.fact.1": "Its stars make a lopsided pentagon. One corner, Elnath, is shared with Taurus: it's also the tip of the bull's horn.",
+	"realnightsky.lore.Aur.fact.2": "Epsilon Aurigae is eclipsed every 27 years by a huge dark disk around its companion, and each eclipse lasts nearly two years.",
+	"realnightsky.lore.Aur.fact.3": "Menkalinan, its second-brightest star, is a pair of stars that dims slightly every four days as one passes in front of the other.",
+
+	"realnightsky.lore.Boo.story.2": "To Chinese astronomers Arcturus was the Great Horn, part of the Azure Dragon that rules the eastern sky in spring.",
+	"realnightsky.lore.Boo.fact.1": "Boötes looks like a kite or an ice-cream cone, with Arcturus at its tip.",
+	"realnightsky.lore.Boo.fact.2": "The Quadrantid meteors of early January are named after a lost constellation, the Mural Quadrant, that once filled the north of Boötes.",
+	"realnightsky.lore.Boo.fact.3": "Far behind it lies the Boötes Void, a region of space about 330 million light-years across with almost no galaxies in it.",
+
+	"realnightsky.lore.CMa.story.2": "In China, Sirius was the Celestial Wolf, and stars of Canis Major and Puppis made a great bow and arrow aimed at it.",
+	"realnightsky.lore.CMa.fact.1": "VY Canis Majoris, a red hypergiant here, is one of the largest stars known: over a thousand times wider than the Sun.",
+	"realnightsky.lore.CMa.fact.2": "Just below Sirius, M41 is a star cluster you can glimpse by eye on a dark night. Aristotle may have seen it around 325 BC.",
+	"realnightsky.lore.CMa.fact.3": "About five million years ago, Adhara, the dog's hind leg, passed close to us and was the brightest star in Earth's sky.",
+
+	"realnightsky.lore.CMi.fact.1": "With only a handful of stars, Canis Minor is one of the smaller constellations.",
+	"realnightsky.lore.CMi.fact.2": "Luyten's Star, a faint red dwarf 12 light-years away, sits here. One of its planets circles at a distance where water could be liquid.",
+
+	"realnightsky.lore.CVn.fact.1": "The Whirlpool Galaxy, M51, lies near the end of the Big Dipper's handle. It was the first galaxy whose spiral arms were seen, in 1845.",
+	"realnightsky.lore.CVn.fact.2": "M3, a ball of about half a million stars, is one of the finest globular clusters in the northern sky.",
+	"realnightsky.lore.CVn.fact.3": "La Superba, a deep-red carbon star here, is one of the reddest stars you can see.",
+
+	"realnightsky.lore.Cae.fact.1": "Its brightest star is only magnitude 4.4, so you need a dark sky to see anything at all.",
+	"realnightsky.lore.Cae.fact.2": "Caelum is the eighth-smallest of the 88 constellations.",
+
+	"realnightsky.lore.Cam.fact.1": "Kemble's Cascade, a chain of about twenty faint stars ending in a small cluster, is a favorite sight here.",
+	"realnightsky.lore.Cam.fact.2": "It's the 18th-largest constellation, yet its brightest star is only magnitude 4.",
+	"realnightsky.lore.Cam.fact.3": "In 2014 a meteor storm was predicted from this direction, from the dust of a comet. It turned out to be only a light shower.",
+
+	"realnightsky.lore.Cap.fact.1": "Capricornus is the smallest zodiac constellation: a faint triangle that looks like a boat or a lopsided smile.",
+	"realnightsky.lore.Cap.fact.2": "Algedi, at the goat's head, is a pair that sharp eyes can split into two stars.",
+	"realnightsky.lore.Cap.fact.3": "Long ago the Sun stood here at the December solstice. That's why the southern tropic is called the Tropic of Capricorn.",
+
+	"realnightsky.lore.Car.fact.1": "The Carina Nebula is bigger and brighter than the Orion Nebula, but too far south to see from most of the northern world.",
+	"realnightsky.lore.Car.fact.2": "Eta Carinae, inside the nebula, is a giant star that erupted in the 1840s and briefly became the second-brightest star in the sky.",
+	"realnightsky.lore.Car.fact.3": "The False Cross, four stars shared with Vela, can fool people looking for the Southern Cross.",
+
+	"realnightsky.lore.Cen.story.2": "For the Boorong people of Victoria, Australia, the two Pointer stars are brothers who hunted down a great emu.",
+	"realnightsky.lore.Cen.fact.1": "Omega Centauri is the biggest globular cluster of our galaxy, millions of stars in a ball. Your eyes see it as a fuzzy star.",
+	"realnightsky.lore.Cen.fact.2": "Centaurus A, a giant galaxy with a dark lane of dust across it, is one of the closest active galaxies, about 12 million light-years away.",
+	"realnightsky.lore.Cen.fact.3": "Centaurus is the ninth-largest constellation.",
+
+	"realnightsky.lore.Cep.fact.1": "Mu Cephei, William Herschel's \"Garnet Star\", is a red supergiant so deep in color it looks like a jewel through a spyglass.",
+	"realnightsky.lore.Cep.fact.2": "Earth's wobble will make Gamma Cephei the North Star in about a thousand years.",
+	"realnightsky.lore.Cep.fact.3": "It's so close to the north pole of the sky that from mid-northern latitudes it never sets.",
+
+	"realnightsky.lore.Cet.fact.1": "Cetus is the fourth-largest constellation.",
+	"realnightsky.lore.Cet.fact.2": "Tau Ceti, a Sun-like star only 12 light-years away, was one of the first stars listened to for alien radio signals, in 1960.",
+	"realnightsky.lore.Cet.fact.3": "M77, near the whale's head, is a spiral galaxy with an unusually bright, busy center.",
+
+	"realnightsky.lore.Cha.fact.1": "Chamaeleon sits right beside the south pole of the sky. From 40°N it never rises.",
+	"realnightsky.lore.Cha.fact.2": "Its dark clouds of gas and dust, about 500 light-years away, are one of the closest places where stars are being born.",
+
+	"realnightsky.lore.Cir.fact.1": "The Circinus Galaxy, hidden behind the glow of the Milky Way, is one of the closest galaxies with a very active center.",
+	"realnightsky.lore.Cir.fact.2": "Its brightest star, Alpha Circini, flickers in brightness every 6.8 minutes.",
+
+	"realnightsky.lore.Cnc.story.2": "In China the Beehive was a ghostly mist among the stars, said to be the breath of the departed.",
+	"realnightsky.lore.Cnc.fact.1": "Cancer is the faintest zodiac constellation: its brightest star is only magnitude 3.5.",
+	"realnightsky.lore.Cnc.fact.2": "Galileo turned his new telescope on the Beehive in 1610 and counted about 40 stars.",
+	"realnightsky.lore.Cnc.fact.3": "M67, a second cluster here, is one of the oldest known: about 4 billion years, nearly as old as the Sun.",
+	"realnightsky.lore.Cnc.fact.4": "Long ago the Sun stood here at the June solstice, which gave the Tropic of Cancer its name.",
+
+	"realnightsky.lore.Col.fact.1": "Columba sits below Lepus, the hare at Orion's feet, low in the south in winter from northern lands.",
+	"realnightsky.lore.Col.fact.2": "Mu Columbae is a runaway star, flung out of Orion about 2.5 million years ago. Its twin, AE Aurigae, is speeding the opposite way.",
+
+	"realnightsky.lore.Com.fact.1": "The north pole of our galaxy lies here: looking at Coma Berenices, you're looking straight up out of the Milky Way's flat disk.",
+	"realnightsky.lore.Com.fact.2": "That clear view lets us see far: the Coma Cluster, over a thousand galaxies, lies behind it about 320 million light-years away.",
+	"realnightsky.lore.Com.fact.3": "The Black Eye Galaxy, M64, has a dark band of dust across its bright center.",
+
+	"realnightsky.lore.CrA.fact.1": "A neat little arc of stars beneath the Archer, easy to spot from southern places.",
+	"realnightsky.lore.CrA.fact.2": "A dark cloud here, about 430 light-years away, is one of the nearest places where new stars are forming.",
+
+	"realnightsky.lore.CrB.story.2": "The Shawnee told of twelve sisters who came down from the sky in a basket to dance. A hunter, Waupee, won one of them as his wife.",
+	"realnightsky.lore.CrB.fact.1": "Alphecca, the jewel of the crown, is a pair of stars that dims slightly every 17 days as one passes in front of the other.",
+	"realnightsky.lore.CrB.fact.2": "R Coronae Borealis does the opposite of a nova: now and then it fades for months, as clouds of soot form around it.",
+	"realnightsky.lore.CrB.fact.3": "T Coronae Borealis last flared in 1946, and before that in 1866. When it erupts it can briefly be as bright as the Pole Star.",
+
+	"realnightsky.lore.Crt.fact.1": "Its stars make a recognizable cup, though all of them are fairly faint.",
+	"realnightsky.lore.Crt.fact.2": "Behind the cup hides Crater II, one of the largest and faintest of the small galaxies that circle the Milky Way."
+}

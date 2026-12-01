@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "realnightsky:gui/sprites/achievement/put_a_ring_on_it"
+  }
+}

@@ -1,0 +1,133 @@
+Real Night Sky
+Copyright (c) 2026 elixf7
+The Real Night Sky source code is licensed under the MIT License (see LICENSE).
+
+This product bundles third-party data under its own license:
+
+--------------------------------------------------------------------------------
+Star data: HYG Database, version 4.1
+  Source:   https://github.com/astronexus/HYG-Database (hyg/CURRENT/hygdata_v41.csv)
+            https://www.astronexus.com/hyg
+  Author:   David Nash (astronexus)
+  License:  Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+            https://creativecommons.org/licenses/by-sa/4.0/
+  Files:    assets/realnightsky/data/stars.bin
+            assets/realnightsky/data/star_names.tsv
+  Changes:  Filtered to stars of apparent magnitude <= 9.0 (excluding the Sun), reduced to position
+            (as unit vectors), magnitude, B-V color index, Hipparcos and HD numbers, distance (converted
+            to light-years), luminosity, constellation, spectral type (coded as class, subclass and
+            luminosity class; replaced by the class implied by the B-V color where the two contradict),
+            variable/multiple flags, radial velocity, proper motion and naming fields, sorted by magnitude,
+            and converted to Real Night Sky's formats by tools/build_star_catalog.py.
+  These derived data files are licensed under CC BY-SA 4.0. The license of the data does not apply to
+  Real Night Sky's source code.
+  HYG's star names come from the IAU Working Group on Star Names list.
+--------------------------------------------------------------------------------
+Globular cluster structure: Catalog of Parameters for Milky Way Globular Clusters (2010 edition)
+  Source:   https://physics.mcmaster.ca/~harris/mwgc.dat (William E. Harris, McMaster University)
+  Citation: Harris, W.E. 1996, AJ, 112, 1487 (2010 edition)
+  Terms:    supplied free of charge; anyone supplying it in turn must refer to the original source (above)
+            without charging a fee.
+  Used:     concentration, core and half-light radii, central surface brightness and ellipticity of each
+            globular cluster, written into the painter column of assets/realnightsky/data/deep_sky.tsv by
+            tools/build_deep_sky.py, to shape the clusters' pictures.
+--------------------------------------------------------------------------------
+Deeper star data: AT-HYG (Augmented Tycho-HYG), version 4.0
+  Source:   https://codeberg.org/astronexus/athyg (data/subsets/athyg_40_reduced_m11.csv.gz, downloaded 2026-11-26)
+  Author:   David Nash (astronexus)
+  License:  Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+            https://creativecommons.org/licenses/by-sa/4.0/
+  Files:    assets/realnightsky/data/deep_stars.bin
+  Changes:  Tycho VT and BT-VT converted to Johnson V and B-V (V = VT - 0.090 (BT-VT), B-V = 0.850 (BT-VT));
+            filtered to V <= 10.5, leaving out the stars already in stars.bin (by HYG id, and any within 3
+            arcseconds of one); reduced to position, magnitude, B-V, distance (converted to light-years),
+            Tycho-2 number and constellation; sorted by magnitude and converted to Real Night Sky's format by
+            tools/build_deep_stars.py.
+  These derived data files are licensed under CC BY-SA 4.0.
+  AT-HYG is built on the Tycho-2 Catalogue (Hog et al. 2000, A&A 355, L27) from ESA's Hipparcos mission,
+  with distances from ESA's Gaia mission (Gaia Data Release 3, Gaia Collaboration 2023).
+--------------------------------------------------------------------------------
+Constellation figures: Stellarium, "modern" sky culture
+  Source:   https://github.com/Stellarium/stellarium (skycultures/modern/index.json, master at c47c9567,
+            downloaded 2026-11-23)
+  Author:   Stellarium's team
+  License:  Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) for text and data
+            https://creativecommons.org/licenses/by-sa/4.0/
+  Files:    assets/realnightsky/data/constellations.tsv
+            the constellation names in assets/realnightsky/lang/en_us.json (realnightsky.constellation.*)
+  Changes:  The stick figures (pairs of Hipparcos stars) were converted to line segments with star positions
+            and magnitudes from the HYG Database v4.1 (above), and the IAU names were taken from the "native"
+            name field, by tools/build_constellations.py. These derived data files are licensed under
+            CC BY-SA 4.0. The license of the data does not apply to Real Night Sky's source code.
+--------------------------------------------------------------------------------
+Constellation art: Stellarium, "modern" sky culture illustrations
+  Source:   https://github.com/Stellarium/stellarium (skycultures/modern/illustrations/*.png, master at
+            c47c9567, downloaded 2026-11-24)
+  Author:   Stellarium's team
+  License:  Free Art License (https://artlibre.org/licence/lal/en/)
+  Files:    assets/realnightsky/textures/constellation/*.png
+            assets/realnightsky/data/constellation_art.tsv (anchor points; star positions from HYG v4.1, above)
+  Changes:  Shrunk to pixel art (24-128 pixels across, about 0.35 degrees of sky per pixel), converted to
+            grey with transparent black, by tools/build_constellations.py --art. These modified images are
+            distributed under the Free Art License. The license of the art does not apply to Real Night Sky's
+            source code.
+--------------------------------------------------------------------------------
+Constellation areas: International Astronomical Union constellation boundaries
+  Source:   areas in square degrees as tabulated in Wikipedia, "IAU designated constellations by area"
+            (retrieved 2026-11-24), from the IAU boundaries (Delporte, 1930)
+  Files:    assets/realnightsky/data/constellation_facts.tsv (area, size rank, and Real Night Sky's own origin groups)
+  These are facts, compiled by Real Night Sky; no text was copied.
+--------------------------------------------------------------------------------
+Planet and moon positions: Astronomy Engine 2.1.19 (https://github.com/cosinekitty/astronomy)
+  Files:    assets/realnightsky/data/astronomy_tables.tsv (its truncated VSOP87 planet series and L1.2
+            Galilean moon series, copied by tools/DumpAstronomyTables.java), and the algorithms in
+            io.github.elixf7.realnightsky.astro.Planets, ported from its Kotlin source.
+  License:  MIT, reproduced here:
+
+  MIT License
+
+  Copyright (c) 2019-2025 Don Cross <cosinekitty@gmail.com>
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the "Software"), to deal
+  in the Software without restriction, including without limitation the rights
+  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in all
+  copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+  SOFTWARE.
+--------------------------------------------------------------------------------
+Titan's orbit: JPL Planetary Satellite Mean Elements (https://ssd.jpl.nasa.gov/sats/elem/, SAT441,
+  retrieved 2026-11-24); its starting angle fitted to JPL Horizons positions for 2000-2050.
+  Facts (orbital elements), used in io.github.elixf7.realnightsky.astro.Planets.
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Milky Way: NASA Scientific Visualization Studio, "Deep Star Maps 2020" (https://svs.gsfc.nasa.gov/4851/)
+  Credit:   NASA/Goddard Space Flight Center Scientific Visualization Studio. Gaia DR2: ESA/Gaia/DPAC.
+  License:  Public domain (SVS: "All of our content is in the public domain (unless otherwise noted)").
+  Files:    assets/realnightsky/textures/sky/milky_way.png
+            assets/realnightsky/data/milky_way_dust.bin
+  Changes:  The 4096x2048 Milky Way layer (bright stars already removed) was halved, cleaned of remaining
+            pinpoint stars with a median filter, color-graded and brightness-stretched, and random "star dust"
+            points were sampled from it, by tools/build_milky_way.py.
+--------------------------------------------------------------------------------
+Deep-sky objects: OpenNGC (https://github.com/mattiaverga/OpenNGC), database_files/NGC.csv and addendum.csv
+  Author:   Mattia Verga
+  License:  Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+            https://creativecommons.org/licenses/by-sa/4.0/
+  Files:    assets/realnightsky/data/deep_sky.tsv
+  Changes:  The 110 Messier objects (M102 taken as NGC 5866) and 7 more (Double Cluster, Hyades, Omega
+            Centauri, 47 Tucanae, Large and Small Magellanic Clouds, Carina Nebula) were selected; positions,
+            sizes, position angles and magnitudes were converted, and Real Night Sky's own names, types, rounded
+            distances and picture choices were added, by tools/build_deep_sky.py. This derived data file is
+            licensed under CC BY-SA 4.0. The license of the data does not apply to Real Night Sky's source code.
+  OpenNGC credits NED, SIMBAD, HyperLEDA and HEASARC as its sources.

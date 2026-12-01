@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "realnightsky",
+	"version": "${version}",
+	"name": "Real Night Sky",
+	"description": "Replaces Minecraft's random stars with the real night sky: real stars, planets, and constellations you can learn through the spyglass.",
+	"authors": [
+		"elixf7"
+	],
+	"contact": {
+		"sources": "https://github.com/elixf7/real-night-sky",
+		"issues": "https://github.com/elixf7/real-night-sky/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/realnightsky/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"io.github.elixf7.realnightsky.RealNightSkyClient"
+		],
+		"modmenu": [
+			"io.github.elixf7.realnightsky.compat.modmenu.RealNightSkyModMenu"
+		]
+	},
+	"mixins": [
+		"realnightsky.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": "*",
+		"yet_another_config_lib_v3": "*"
+	}
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "realnightsky:gui/sprites/achievement/jupiter_and_company_locked"
+  }
+}

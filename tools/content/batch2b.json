@@ -1,0 +1,96 @@
+{
+	"_comment": "Phase 10 content, batch 2b: constellations Corvus to Ophiuchus (2026-11-26).",
+
+	"realnightsky.lore.Crv.fact.1": "Corvus is a small four-sided figure, easy to spot low in the south on spring evenings.",
+	"realnightsky.lore.Crv.fact.2": "The two top stars of the crow point up and to the left toward Spica in Virgo.",
+	"realnightsky.lore.Crv.fact.3": "The Antennae Galaxies, two spiral galaxies in the middle of a collision, lie at the crow's edge.",
+
+	"realnightsky.lore.Del.fact.1": "Sualocin and Rotanev spell Nicolaus Venator backwards: the Latin name of Niccolò Cacciatore, an assistant at Palermo Observatory who slipped them into a star catalog in 1814.",
+	"realnightsky.lore.Del.fact.2": "The dolphin's diamond of four stars is also called Job's Coffin.",
+	"realnightsky.lore.Del.fact.3": "One of the smallest constellations, but easy to spot just east of Altair.",
+
+	"realnightsky.lore.Dor.fact.1": "The Tarantula Nebula, inside the Large Magellanic Cloud, is the busiest star nursery in our whole neighborhood of galaxies.",
+	"realnightsky.lore.Dor.fact.2": "In 1987 a star in the Large Magellanic Cloud exploded: Supernova 1987A, the closest supernova seen since 1604.",
+	"realnightsky.lore.Dor.fact.3": "The Large Magellanic Cloud is about 160,000 light-years away, one of the closest galaxies to ours.",
+
+	"realnightsky.lore.Dra.story.2": "Some ancient Egyptian star charts show a great hippopotamus goddess, a protector of mothers, around these northern stars.",
+	"realnightsky.lore.Dra.fact.1": "The Cat's Eye Nebula lies here: one of the most intricate shells of gas a dying star has ever left behind.",
+	"realnightsky.lore.Dra.fact.2": "The Draconid meteors of early October come from the dust of Comet Giacobini-Zinner. In 1933 and 1946 they came down in storms.",
+	"realnightsky.lore.Dra.fact.3": "Draco is the eighth-largest constellation, coiling more than halfway around the north pole of the sky.",
+
+	"realnightsky.lore.Equ.fact.1": "Equuleus is the second-smallest constellation, after the Southern Cross.",
+	"realnightsky.lore.Equ.fact.2": "Its brightest star, Kitalpha, is only magnitude 3.9.",
+
+	"realnightsky.lore.Eri.fact.1": "Eridanus is the sixth-largest constellation. The river starts near Rigel and flows far south to Achernar.",
+	"realnightsky.lore.Eri.fact.2": "Epsilon Eridani, a young Sun-like star only 10.5 light-years away, has a planet and belts of dust, like a young version of our Solar System.",
+	"realnightsky.lore.Eri.fact.3": "40 Eridani, home of Vulcan in Star Trek, really is a triple star: an orange dwarf, a white dwarf and a red dwarf.",
+
+	"realnightsky.lore.For.fact.1": "The Fornax Cluster, about 60 million light-years away, is one of the nearest crowds of galaxies.",
+	"realnightsky.lore.For.fact.2": "The Fornax Dwarf, a small galaxy circling ours, has six globular clusters of its own.",
+
+	"realnightsky.lore.Gru.fact.1": "Its two brightest stars look nothing alike: Alnair is blue-white, Beta Gruis deep orange-red.",
+	"realnightsky.lore.Gru.fact.2": "Alnair, the crane's brightest star, is about 100 light-years away.",
+	"realnightsky.lore.Gru.fact.3": "Far behind the crane lies the Grus Quartet, four galaxies tangled together.",
+
+	"realnightsky.lore.Her.story.2": "Before the Greeks named it Hercules, it was simply \"the Kneeler\": a figure down on one knee, whose older story had already been forgotten.",
+	"realnightsky.lore.Her.fact.1": "Look for the Keystone, four stars in a lopsided square that make the hero's body. The Great Cluster, M13, sits on one side of it.",
+	"realnightsky.lore.Her.fact.2": "In 1974 the Arecibo radio telescope beamed a message toward M13. It will take about 25,000 years to get there.",
+	"realnightsky.lore.Her.fact.3": "The Sun and all its planets are traveling through space toward a point in Hercules, not far from Vega.",
+
+	"realnightsky.lore.Hor.fact.1": "Its brightest star, Alpha Horologii, is only magnitude 3.9.",
+	"realnightsky.lore.Hor.fact.2": "R Horologii, a red giant here, swells and fades over about 400 days, from easy to see to telescope-only.",
+
+	"realnightsky.lore.Hya.fact.1": "Alphard, Hydra's heart, means \"the solitary one\": it's the only bright star in a wide, empty part of the sky.",
+	"realnightsky.lore.Hya.fact.2": "Hydra's head is a small ring of six stars just south of Cancer.",
+	"realnightsky.lore.Hya.fact.3": "M83, the Southern Pinwheel, is a bright spiral galaxy near the snake's tail.",
+
+	"realnightsky.lore.Hyi.fact.1": "Beta Hydri is one of the closest Sun-like stars, about 24 light-years away, and a little older than the Sun.",
+	"realnightsky.lore.Hyi.fact.2": "From 40°N it never rises; it's a far-southern constellation.",
+
+	"realnightsky.lore.Ind.fact.1": "Epsilon Indi has a pair of brown dwarfs circling far out, and a giant planet that the James Webb Space Telescope photographed in 2024.",
+
+	"realnightsky.lore.LMi.fact.1": "Leo Minor has a Beta but no Alpha. Its brightest star is 46 Leonis Minoris, named Praecipua.",
+	"realnightsky.lore.LMi.fact.2": "Hanny's Voorwerp, a strange glowing green cloud beside a galaxy, was found here in 2007 by a Dutch schoolteacher taking part in an online science project.",
+
+	"realnightsky.lore.Lac.fact.1": "Its zigzag of faint stars looks a little like a W, a mini Cassiopeia, in the Milky Way between Cygnus and Andromeda.",
+	"realnightsky.lore.Lac.fact.2": "BL Lacertae was thought to be a variable star, but it's the blazing center of a faraway galaxy, and it gave its name to a whole class of them.",
+
+	"realnightsky.lore.Lep.fact.1": "Lepus lies right below Orion, so it's easy to find once you've found the hunter.",
+	"realnightsky.lore.Lep.fact.2": "Hind's Crimson Star, R Leporis, is one of the reddest stars in the sky: a drop of blood through a telescope.",
+	"realnightsky.lore.Lep.fact.3": "M79 is a globular cluster on the \"wrong\" side of the sky: most of them crowd toward the galaxy's center, over in Sagittarius.",
+
+	"realnightsky.lore.Lib.fact.1": "Zubenelgenubi and Zubeneschamali mean \"southern claw\" and \"northern claw\".",
+	"realnightsky.lore.Lib.fact.2": "Some observers see Zubeneschamali as faintly green, which would make it the only green-looking star. Most see it as white.",
+	"realnightsky.lore.Lib.fact.3": "Gliese 581, a red dwarf about 20 light-years away in Libra, has several planets.",
+
+	"realnightsky.lore.Lup.fact.1": "In AD 1006 the brightest supernova in recorded history blazed up in Lupus. Watchers in China, Egypt and Europe all wrote it down.",
+	"realnightsky.lore.Lup.fact.2": "The wolf lies in a rich stretch of the Milky Way between Scorpius and Centaurus.",
+
+	"realnightsky.lore.Lyn.fact.1": "Lynx is the 28th-largest constellation, yet its brightest star is only magnitude 3.1.",
+	"realnightsky.lore.Lyn.fact.2": "NGC 2419, a globular cluster here, is one of the most distant in our galaxy, about 300,000 light-years away.",
+
+	"realnightsky.lore.Men.fact.1": "Mensa is the faintest constellation of all: its brightest star is only magnitude 5.1.",
+	"realnightsky.lore.Men.fact.2": "Alpha Mensae is a Sun-like star 33 light-years away.",
+
+	"realnightsky.lore.Mic.fact.1": "AU Microscopii, a young red dwarf 32 light-years away, is wrapped in a disk of dust with fast-moving clumps, and it has planets.",
+	"realnightsky.lore.Mic.fact.2": "Its brightest star is only magnitude 4.7.",
+
+	"realnightsky.lore.Mon.fact.1": "The Rosette Nebula, a wreath of glowing gas around a young star cluster, blooms here.",
+	"realnightsky.lore.Mon.fact.2": "The Christmas Tree Cluster and the Cone Nebula sit together near the unicorn's head.",
+	"realnightsky.lore.Mon.fact.3": "In 2002 V838 Monocerotis flared up, and its flash lit the dust around it in a famous series of Hubble pictures.",
+
+	"realnightsky.lore.Mus.fact.1": "Musca sits in the Milky Way right below the Southern Cross.",
+	"realnightsky.lore.Mus.fact.2": "It was first called Apis, the bee, and only later became a fly.",
+
+	"realnightsky.lore.Nor.fact.1": "Norma has no Alpha or Beta: those stars ended up in neighboring constellations when the borders were drawn.",
+	"realnightsky.lore.Nor.fact.2": "Far behind Norma lies the Great Attractor, a huge pile-up of mass that our galaxy and its neighbors are drifting toward.",
+
+	"realnightsky.lore.Oct.fact.1": "Sigma Octantis, the faint South Star, is only magnitude 5.4: you need a dark sky to see it at all.",
+	"realnightsky.lore.Oct.fact.2": "From 40°N Octans never rises.",
+	"realnightsky.lore.Oct.fact.3": "It's named after the octant, a sailor's angle-measuring tool that came before the sextant.",
+
+	"realnightsky.lore.Oph.fact.1": "Barnard's Star, a faint red dwarf just 6 light-years away, lies in Ophiuchus. It's the closest single star to the Sun, and it has small planets.",
+	"realnightsky.lore.Oph.fact.2": "In 1604 Johannes Kepler watched a supernova here: the last star seen to explode in our own galaxy.",
+	"realnightsky.lore.Oph.fact.3": "The Sun spends about 18 days in Ophiuchus each year, in late November and early December: longer than it spends in Scorpius.",
+	"realnightsky.lore.Oph.fact.4": "Ophiuchus holds many globular clusters, including M10 and M12, within reach of a spyglass."
+}

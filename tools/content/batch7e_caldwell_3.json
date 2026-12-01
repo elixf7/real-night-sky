@@ -1,0 +1,149 @@
+{
+	"_note": "Batch 7e (Phase 16, 2026-11-27): Stories and facts for Caldwell 62-90. Written by us (MIT). Distances match deep_sky.tsv.",
+	"realnightsky.about.dso.c62": "NGC 247 is a big spiral galaxy in Cetus, seen at a steep angle, about 11 million light-years away in the Sculptor Group, one of the nearest galaxy groups to ours.\n\nOne side of its disk has a strange gap: a large region with far fewer bright young stars than the rest, giving the galaxy the nickname the Needle's Eye. Nobody is sure what emptied it.\n\nWilliam Herschel found it in 1784.",
+	"realnightsky.dso.c62.fact.1": "One side of its disk has a big gap with few young stars: the 'Needle's Eye'.",
+	"realnightsky.dso.c62.fact.2": "It's in the Sculptor Group, one of the nearest groups of galaxies to ours.",
+	"realnightsky.dso.c62.fact.3": "It's about 11 million light-years away. William Herschel found it in 1784.",
+
+	"realnightsky.about.dso.c63": "The Helix is one of the closest planetary nebulae to Earth, only about 650 light-years away in Aquarius, so it looks enormous: about half as wide as the full Moon. A Hubble image from 2003 made it famous as the 'Eye of God'.\n\nIt's the shed outer layers of a dying Sun-like star, a ring of gas a couple of light-years across around a tiny, hot white dwarf. Close up, its inner edge is lined with thousands of 'cometary knots': clumps of gas, each bigger than our whole Solar System, with tails streaming away from the star.\n\nBecause its light is spread over so much sky, it's surprisingly faint. Karl Ludwig Harding found it before 1824.",
+	"realnightsky.dso.c63.fact.1": "One of the nearest planetary nebulae, about 650 light-years away.",
+	"realnightsky.dso.c63.fact.2": "Its inner edge has thousands of 'cometary knots', each bigger than our Solar System.",
+	"realnightsky.dso.c63.fact.3": "A 2003 Hubble picture made it famous as the 'Eye of God'.",
+	"realnightsky.dso.c63.fact.4": "It's half the Moon's width but faint, because its light is spread so thin.",
+	"realnightsky.dso.c63.fact.5": "Karl Ludwig Harding found it before 1824.",
+
+	"realnightsky.about.dso.c64": "Around the bright star Tau Canis Majoris is a tight little cluster of young stars, NGC 2362. It's one of the youngest clusters known, only about four or five million years old, and it has already blown away the gas it formed from.\n\nTau Canis Majoris itself is a family of massive, hot stars, among the most luminous in the sky. Its glare outshines the rest of the cluster.\n\nIt's about 4,400 light-years away. Through a small telescope the bright star sits in a sprinkle of fainter ones, like a lamp among moths.",
+	"realnightsky.dso.c64.fact.1": "Only about 4 or 5 million years old: one of the youngest clusters known.",
+	"realnightsky.dso.c64.fact.2": "Tau Canis Majoris at its center is a system of massive, very luminous stars.",
+	"realnightsky.dso.c64.fact.3": "It's about 4,400 light-years away.",
+
+	"realnightsky.about.dso.c65": "On a September night in 1783, Caroline Herschel was sweeping the southern sky with a small telescope her brother had built for her, hunting comets. Low in the south she came across a long, pale streak. It was the Sculptor Galaxy, one of the brightest galaxies in the sky.\n\nIt's a big spiral seen at a steep angle, about 11 million light-years away, the brightest member of the Sculptor Group. Its center is a starburst: stars are forming there far faster than in the Milky Way, and their winds blow gas out of the galaxy.\n\nIts nickname, the Silver Coin, comes from how it looks in a telescope: a bright oval with a silvery shine.",
+	"realnightsky.dso.c65.fact.1": "Caroline Herschel found it in 1783, while hunting for comets.",
+	"realnightsky.dso.c65.fact.2": "Its center is a starburst, making stars much faster than the Milky Way.",
+	"realnightsky.dso.c65.fact.3": "It's the brightest galaxy in the Sculptor Group, about 11 million light-years away.",
+	"realnightsky.dso.c65.fact.4": "Nicknamed the Silver Coin: a bright, silvery oval in a telescope.",
+
+	"realnightsky.about.dso.c66": "NGC 5694 is a small, faint globular cluster in Hydra, about 114,000 light-years away: far out in the Milky Way's halo.\n\nIts stars have a slightly different mix of elements from other globulars, which suggests it wasn't born in the Milky Way at all. It may have come from a small galaxy that our galaxy swallowed long ago.\n\nWilliam Herschel found it in 1784.",
+	"realnightsky.dso.c66.fact.1": "It's about 114,000 light-years away, far out in the Milky Way's halo.",
+	"realnightsky.dso.c66.fact.2": "Its stars' chemistry hints it came from a small galaxy the Milky Way swallowed.",
+	"realnightsky.dso.c66.fact.3": "William Herschel found it in 1784.",
+
+	"realnightsky.about.dso.c67": "NGC 1097 is a barred spiral in Fornax with a long bar and a bright ring of new stars around its core. At the center a black hole is feeding, which makes its core shine.\n\nIt's eating a small companion galaxy, NGC 1097A, which orbits close by. Deep photographs also show four faint, straight streaks of stars shooting out of it, probably the remains of a small galaxy it tore apart long ago.\n\nIt's about 45 million light-years away. William Herschel found it in 1790.",
+	"realnightsky.dso.c67.fact.1": "A ring of new stars circles its core, at the inner end of its bar.",
+	"realnightsky.dso.c67.fact.2": "It's swallowing a small companion galaxy, NGC 1097A.",
+	"realnightsky.dso.c67.fact.3": "Faint straight streaks of stars shoot out of it: remains of a galaxy it tore apart.",
+	"realnightsky.dso.c67.fact.4": "It's about 45 million light-years away in Fornax.",
+
+	"realnightsky.about.dso.c68": "NGC 6729 is a tiny fan of glowing dust in Corona Australis, lit by the young star R Coronae Australis. It's only about 420 light-years away, in one of the nearest nurseries of new stars.\n\nR Coronae Australis is still growing and its brightness changes, so the nebula changes too: its brightness and shape shift over months.\n\nAround it, a dark cloud hides many more newborn stars that only infrared telescopes can see.",
+	"realnightsky.dso.c68.fact.1": "It's lit by R Coronae Australis, a young star that changes in brightness, so the nebula changes too.",
+	"realnightsky.dso.c68.fact.2": "It's in one of the nearest star-forming clouds, about 420 light-years away.",
+	"realnightsky.dso.c68.fact.3": "The dark cloud around it hides newborn stars seen only in infrared.",
+
+	"realnightsky.about.dso.c69": "The Bug Nebula, also called the Butterfly, is a dying star tearing itself apart in Scorpius. Two great lobes of gas fan out from its middle like wings, and the gas is moving at hundreds of kilometers per second.\n\nAt its center, hidden behind a thick ring of dust around its waist, is one of the hottest stars known, at about 200,000 °C. Hubble found it in 2009, after it had hidden for years.\n\nIt's about 3,400 light-years away. The dust ring around its waist is what pinches the gas into two wings.",
+	"realnightsky.dso.c69.fact.1": "Its central star is one of the hottest known, about 200,000 °C.",
+	"realnightsky.dso.c69.fact.2": "A thick ring of dust around its waist pinches the gas into two wings.",
+	"realnightsky.dso.c69.fact.3": "Its gas flies out at hundreds of kilometers per second.",
+	"realnightsky.dso.c69.fact.4": "It's about 3,400 light-years away in Scorpius.",
+
+	"realnightsky.about.dso.c70": "NGC 300 is a big, loose spiral in Sculptor, seen nearly face-on, about 6 million light-years away. It looks a lot like the Triangulum Galaxy: open arms full of pink nebulae and blue clusters.\n\nThe Scottish astronomer James Dunlop found it in 1826 from Parramatta, near Sydney, where he catalogued hundreds of southern nebulae and clusters.\n\nIt holds a black hole in a tight orbit with a Wolf-Rayet star, a binary called NGC 300 X-1 that shines brightly in X-rays.",
+	"realnightsky.dso.c70.fact.1": "James Dunlop found it in 1826 from Parramatta, in Australia.",
+	"realnightsky.dso.c70.fact.2": "It looks a lot like the Triangulum Galaxy (M33).",
+	"realnightsky.dso.c70.fact.3": "It holds NGC 300 X-1: a black hole orbiting a Wolf-Rayet star.",
+	"realnightsky.dso.c70.fact.4": "It's about 6 million light-years away.",
+
+	"realnightsky.about.dso.c71": "NGC 2477 is one of the richest open clusters in the sky: hundreds of stars packed into an area about the size of the full Moon, in Puppis.\n\nIt was found by Nicolas-Louis de Lacaille, who spent 1751 and 1752 at the Cape of Good Hope mapping nearly 10,000 southern stars. He invented 14 constellations there, most named after scientific instruments, like the Telescope, the Microscope and the Air Pump.\n\nThe cluster is about 4,700 light-years away and several hundred million years old.",
+	"realnightsky.dso.c71.fact.1": "Lacaille found it in 1751-52, while mapping the southern sky from the Cape of Good Hope.",
+	"realnightsky.dso.c71.fact.2": "Lacaille also invented 14 constellations, mostly named after instruments.",
+	"realnightsky.dso.c71.fact.3": "It's one of the richest open clusters, about 4,700 light-years away.",
+
+	"realnightsky.about.dso.c72": "NGC 55 is a galaxy in Sculptor seen almost edge-on, long and patchy, nicknamed the String of Pearls for the bright knots of new stars along it.\n\nIt's a lot like the Large Magellanic Cloud turned on its side: a barred, irregular disk without proper spiral arms. At about 6.5 million light-years away, it's one of the closest galaxies beyond the Local Group.\n\nJames Dunlop found it in 1826, from Parramatta in Australia.",
+	"realnightsky.dso.c72.fact.1": "It's like the Large Magellanic Cloud seen edge-on.",
+	"realnightsky.dso.c72.fact.2": "Its bright knots of new stars earned it the name String of Pearls.",
+	"realnightsky.dso.c72.fact.3": "It's about 6.5 million light-years away. James Dunlop found it in 1826.",
+
+	"realnightsky.about.dso.c73": "NGC 1851 is a dense, bright globular cluster in Columba, the Dove, about 40,000 light-years away.\n\nGlobular clusters were long thought to be the simplest things in astronomy: all their stars born at once. NGC 1851 helped show they're not. Hubble found two families of stars in it, with slightly different ages or chemistry.\n\nIts crowded core also holds an X-ray burster, a neutron star stealing gas from a companion, which flares in X-rays now and then. James Dunlop found the cluster in 1826.",
+	"realnightsky.dso.c73.fact.1": "It holds two families of stars, which shows globulars aren't as simple as once thought.",
+	"realnightsky.dso.c73.fact.2": "Its core holds an X-ray burster: a neutron star feeding on a companion.",
+	"realnightsky.dso.c73.fact.3": "It's about 40,000 light-years away. James Dunlop found it in 1826.",
+
+	"realnightsky.about.dso.c74": "On 12 July 2022, the world saw the James Webb Space Telescope's first pictures, and one of them was this: the Eight-Burst Nebula, NGC 3132, in Vela.\n\nIt's the shed outer layers of a dying star, a set of nested shells that look like a figure eight in a small telescope. Webb's infrared eyes showed that the dying star isn't alone: it has a companion, and the dying star is wrapped in dust. The pair has stirred the shells into rings and ripples.\n\nIt's about 2,500 light-years away. John Herschel found it in 1835, from the Cape of Good Hope.",
+	"realnightsky.dso.c74.fact.1": "One of the first pictures from the James Webb Space Telescope, released on 12 July 2022.",
+	"realnightsky.dso.c74.fact.2": "Webb showed its dying star has a companion, and is wrapped in dust.",
+	"realnightsky.dso.c74.fact.3": "Its nested shells look like a figure eight in a small telescope.",
+	"realnightsky.dso.c74.fact.4": "John Herschel found it in 1835.",
+
+	"realnightsky.about.dso.c75": "NGC 6124 is a big, bright open cluster in Scorpius, about 1,500 light-years away: a hundred or so stars spread over an area bigger than the full Moon.\n\nLacaille found it in 1751 from the Cape of Good Hope.\n\nIt lies low in the sky for northern observers, but from the south it rides high in the Milky Way's bright core.",
+	"realnightsky.dso.c75.fact.1": "A big, bright cluster wider than the full Moon, about 1,500 light-years away.",
+	"realnightsky.dso.c75.fact.2": "Lacaille found it in 1751 from the Cape of Good Hope.",
+
+	"realnightsky.about.dso.c76": "NGC 6231 is a brilliant cluster of hot, young, massive stars in Scorpius, sometimes called the Northern Jewel Box. It's the heart of a whole group of giant young stars, Scorpius OB1, about 5,200 light-years away.\n\nTo the naked eye, NGC 6231 and the stars around it look like a comet. The cluster is the comet's head; a trail of stars running from it toward Zeta Scorpii is the tail. It's called the False Comet.\n\nThe Sicilian astronomer Giovanni Battista Hodierna recorded it before 1654.",
+	"realnightsky.dso.c76.fact.1": "With the stars around it, it looks like a comet to the naked eye: the False Comet.",
+	"realnightsky.dso.c76.fact.2": "It's the heart of Scorpius OB1, a group of massive young stars.",
+	"realnightsky.dso.c76.fact.3": "Giovanni Battista Hodierna recorded it before 1654.",
+	"realnightsky.dso.c76.fact.4": "It's about 5,200 light-years away.",
+
+	"realnightsky.about.dso.c77": "Centaurus A is the nearest galaxy with a giant black hole that's blasting out jets, about 12 million light-years away. James Dunlop found it in 1826.\n\nIn a telescope it's a bright, round glow cut in two by a dark band of dust. That dust lane is the wreckage of a spiral galaxy that Centaurus A swallowed. Hidden in its middle, a black hole of about 55 million Suns shoots jets of particles out into space, far beyond the galaxy itself.\n\nIt's one of the brightest radio sources in the sky, and in 2021 the Event Horizon Telescope photographed the base of its jet.",
+	"realnightsky.dso.c77.fact.1": "Its dark lane of dust is the wreckage of a spiral galaxy it swallowed.",
+	"realnightsky.dso.c77.fact.2": "Its black hole shoots jets far beyond the galaxy.",
+	"realnightsky.dso.c77.fact.3": "It's one of the brightest radio sources in the sky.",
+	"realnightsky.dso.c77.fact.4": "In 2021 the Event Horizon Telescope photographed the base of its jet.",
+	"realnightsky.dso.c77.fact.5": "It's about 12 million light-years away. James Dunlop found it in 1826.",
+
+	"realnightsky.about.dso.c78": "NGC 6541 is a bright globular cluster in Corona Australis, the Southern Crown, about 24,500 light-years away.\n\nThe Italian astronomer Niccolò Cacciatore found it in 1826 from Palermo. James Dunlop found it independently in Australia the same year.\n\nIts core is very dense, and it's one of the brighter globulars in the southern sky.",
+	"realnightsky.dso.c78.fact.1": "Niccolò Cacciatore found it in 1826 from Palermo; James Dunlop found it the same year.",
+	"realnightsky.dso.c78.fact.2": "It's about 24,500 light-years away in the Southern Crown.",
+
+	"realnightsky.about.dso.c79": "NGC 3201 is a loose globular cluster in Vela that goes the wrong way: it orbits the Milky Way backwards, against the spin of the galaxy. That suggests it was captured from somewhere else.\n\nIn 2018 astronomers found a star in it swinging around an invisible partner of about four Suns: a black hole, the first found in a globular cluster by watching a star's motion.\n\nIt's about 16,000 light-years away. James Dunlop found it in 1826.",
+	"realnightsky.dso.c79.fact.1": "It orbits the Milky Way backwards, against the galaxy's spin.",
+	"realnightsky.dso.c79.fact.2": "In 2018 a star was found circling a black hole in it, the first found that way in a globular.",
+	"realnightsky.dso.c79.fact.3": "It's about 16,000 light-years away. James Dunlop found it in 1826.",
+
+	"realnightsky.about.dso.c81": "NGC 6352 is a globular cluster in Ara, the Altar, about 18,000 light-years away.\n\nMost globulars are poor in heavy elements, but NGC 6352 is rich in them, and it orbits close to the Milky Way's disk. It probably formed later than most, from gas already enriched by earlier stars.\n\nJames Dunlop found it in 1826.",
+	"realnightsky.dso.c81.fact.1": "It's rich in heavy elements, unlike most globular clusters.",
+	"realnightsky.dso.c81.fact.2": "It orbits close to the Milky Way's disk.",
+	"realnightsky.dso.c81.fact.3": "It's about 18,000 light-years away. James Dunlop found it in 1826.",
+
+	"realnightsky.about.dso.c82": "NGC 6193 is a young cluster in Ara whose hot stars light up the nebula NGC 6188 beside it. Photographs of that nebula show dark, twisting clouds that look like dragons fighting, so it's nicknamed the Fighting Dragons of Ara.\n\nThe cluster is only a few million years old, about 3,800 light-years away. Its two brightest stars are massive and hot, and their light is eroding the edge of the cloud they were born in.",
+	"realnightsky.dso.c82.fact.1": "Its stars light the nebula NGC 6188, the 'Fighting Dragons of Ara'.",
+	"realnightsky.dso.c82.fact.2": "It's only a few million years old.",
+	"realnightsky.dso.c82.fact.3": "It's about 3,800 light-years away.",
+
+	"realnightsky.about.dso.c83": "NGC 4945 is a big spiral in Centaurus seen almost edge-on, about 11 million light-years away, a neighbor of Centaurus A.\n\nIts core hides an active black hole behind thick dust. X-ray telescopes see it as one of the brightest sources of hard X-rays in the sky, even though in visible light the core looks quiet.\n\nJames Dunlop found it in 1826.",
+	"realnightsky.dso.c83.fact.1": "Its core hides an active black hole behind dust; X-rays see right through.",
+	"realnightsky.dso.c83.fact.2": "It's a neighbor of Centaurus A, about 11 million light-years away.",
+	"realnightsky.dso.c83.fact.3": "James Dunlop found it in 1826.",
+
+	"realnightsky.about.dso.c84": "NGC 5286 is a compact globular cluster in Centaurus, about 38,000 light-years away, close in the sky to the star M Centauri, which makes it easy to find.\n\nLike several globulars, it holds stars with different mixes of elements, a sign it had more than one round of star birth.\n\nJames Dunlop found it in 1826.",
+	"realnightsky.dso.c84.fact.1": "It's next to the star M Centauri in the sky, which makes it easy to find.",
+	"realnightsky.dso.c84.fact.2": "It's about 38,000 light-years away. James Dunlop found it in 1826.",
+
+	"realnightsky.about.dso.c85": "The Omicron Velorum Cluster is a bright, scattered cluster in Vela, easy to see with the naked eye, only about 500 light-years away. The Persian astronomer al-Sufi described it around the year 964.\n\nIts stars are about 50 million years old: young, blue and white, with the bright star Omicron Velorum among them.\n\nIt's so close and so spread out that binoculars show it best.",
+	"realnightsky.dso.c85.fact.1": "Al-Sufi described it around 964.",
+	"realnightsky.dso.c85.fact.2": "It's only about 500 light-years away, a naked-eye cluster.",
+	"realnightsky.dso.c85.fact.3": "Its stars are about 50 million years old.",
+
+	"realnightsky.about.dso.c86": "NGC 6397 is one of the two nearest globular clusters to Earth, about 7,500 light-years away in Ara. Lacaille found it in 1751.\n\nBecause it's so close, Hubble could see its faintest, coolest white dwarfs, the cooling embers of long-dead stars. Measuring how far they've cooled gave the cluster's age: about 12 to 13 billion years, nearly as old as the universe.\n\nIts core has collapsed: its stars are packed so tightly in the middle that it shines like a bright point.",
+	"realnightsky.dso.c86.fact.1": "One of the two nearest globular clusters, about 7,500 light-years away.",
+	"realnightsky.dso.c86.fact.2": "Hubble dated it from its coolest white dwarfs: about 12 to 13 billion years old.",
+	"realnightsky.dso.c86.fact.3": "Its core has collapsed into a tight, bright knot of stars.",
+	"realnightsky.dso.c86.fact.4": "Lacaille found it in 1751.",
+
+	"realnightsky.about.dso.c87": "NGC 1261 is a globular cluster in Horologium, the Pendulum Clock, about 53,000 light-years away.\n\nHorologium is one of Lacaille's constellations, named after the pendulum clocks that astronomers of his time used to time the stars. NGC 1261 is the brightest thing in it.\n\nJames Dunlop found the cluster in 1826.",
+	"realnightsky.dso.c87.fact.1": "It's in Horologium, the Pendulum Clock, one of Lacaille's constellations.",
+	"realnightsky.dso.c87.fact.2": "It's about 53,000 light-years away. James Dunlop found it in 1826.",
+
+	"realnightsky.about.dso.c88": "NGC 5823 is an open cluster on the border of Circinus and Lupus, about 3,400 light-years away.\n\nCircinus, the drawing compass, is another of Lacaille's instrument constellations, one of the smallest in the sky.\n\nIn a small telescope the cluster is a soft, misty patch with a few dozen faint stars.",
+	"realnightsky.dso.c88.fact.1": "It's on the border of Circinus, the Compass, one of the smallest constellations.",
+	"realnightsky.dso.c88.fact.2": "It's about 3,400 light-years away.",
+
+	"realnightsky.about.dso.c89": "The S Normae Cluster holds a rare treasure: a Cepheid variable star, S Normae, that pulses in brightness every 9.75 days.\n\nCepheids are cosmic yardsticks. Their pulse tells their true brightness, so how bright they look tells how far away they are. But a yardstick needs calibrating, and a Cepheid in a cluster, whose distance can be measured another way, is one of the best ways to do it.\n\nPatrick Moore's original list called this object NGC 6067 by mistake. His description matched NGC 6087, so that's what Caldwell 89 is.",
+	"realnightsky.dso.c89.fact.1": "It holds the Cepheid S Normae, which pulses every 9.75 days.",
+	"realnightsky.dso.c89.fact.2": "A Cepheid in a cluster helps calibrate the distances to galaxies.",
+	"realnightsky.dso.c89.fact.3": "Moore's original list called it NGC 6067 by mistake.",
+	"realnightsky.dso.c89.fact.4": "It's about 3,300 light-years away in Norma.",
+
+	"realnightsky.about.dso.c90": "NGC 2867 is a small, bright planetary nebula in Carina, a little blue-green disk about 5,500 light-years away. John Herschel found it in 1834.\n\nIts central star is hot and hydrogen-poor: it shows bright lines of carbon, like the star at the heart of the Bow-Tie Nebula.",
+	"realnightsky.dso.c90.fact.1": "A small blue-green disk, the shed layers of a dying star.",
+	"realnightsky.dso.c90.fact.2": "John Herschel found it in 1834.",
+	"realnightsky.dso.c90.fact.3": "It's about 5,500 light-years away in Carina."
+}

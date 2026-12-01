@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "realnightsky:gui/sprites/achievement/out_of_the_shadows_locked"
+  }
+}

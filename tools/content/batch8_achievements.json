@@ -1,0 +1,17 @@
+{
+	"realnightsky.journal.achievements": "Achievements",
+	"realnightsky.config.achievements": "Real Night Sky achievements",
+	"realnightsky.config.achievements.description": "Track observing challenges and show the Achievements tab in the Sky Journal. Earned achievements are saved when you turn this off.",
+	"realnightsky.config.achievement_toasts": "Achievement pop-ups",
+	"realnightsky.config.achievement_toasts.description": "Show a Minecraft-style toast when you earn a Real Night Sky achievement.",
+	"realnightsky.config.achievement_fanfare": "Challenge fanfare",
+	"realnightsky.config.journal_reset.description": "Forget everything you've found and all earned achievements. Asks first.",
+	"realnightsky.config.journal_reset.message": "All sightings and earned Real Night Sky achievements, in every world, will be forgotten. This can't be undone.",
+	"realnightsky.config.achievement_fanfare.description": "Play Minecraft's challenge completion sound with achievement pop-ups.",
+	"realnightsky.achievement.comet_and_get_it.title": "Comet and Get It",
+	"realnightsky.achievement.comet_and_get_it.description": "Select Comet Encke at 25× or higher while it has a tail and is magnitude 8.5 or brighter.",
+	"realnightsky.achievement.the_long_game.title": "The Long Game",
+	"realnightsky.achievement.the_long_game.description": "Frame Jupiter and Saturn together in the spyglass when they're within 2°. Select either planet.",
+	"realnightsky.achievement.double_feature.title": "Double Feature",
+	"realnightsky.achievement.double_feature.description": "Select Jupiter at 40× or higher while two moons cast shadows on its visible face."
+}

@@ -1,0 +1,14 @@
+{
+	"_note": "Batch 7b (Phase 16, 2026-11-27): journal gallery tabs. Written by us (MIT).",
+	"realnightsky.journal.filter.all": "All",
+	"realnightsky.journal.filter.galaxies": "Galaxies",
+	"realnightsky.journal.filter.nebulae": "Nebulae",
+	"realnightsky.journal.filter.clusters": "Clusters",
+	"realnightsky.journal.filter.messier": "Messier",
+	"realnightsky.journal.filter.caldwell": "Caldwell",
+	"realnightsky.journal.filter.major": "Major",
+	"realnightsky.journal.filter.named": "All named",
+	"realnightsky.journal.filter.giants": "Giants",
+	"realnightsky.journal.filter.variables": "Variables",
+	"realnightsky.journal.filter.doubles": "Doubles"
+}
