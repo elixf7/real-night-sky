@@ -4,6 +4,10 @@
 
 **The real night sky in Minecraft.** Real Night Sky replaces Minecraft's random stars with the stars, planets and constellations you would see outside, and lets you learn them through the spyglass.
 
+As an astronomy and astrophysics nerd I've always wanted to be able to explore the real night sky in Minecraft. There are some excellent mods out there, but nothing that had the depth of content, realism, and compatibility with Complementary that I was looking for. So, I finally decided to make my own! This is my first mod, so please be kind and let me know of anything I can improve.
+
+**Video:** [watch it on YouTube](https://www.youtube.com/watch?v=9cqvePdEG4k)
+
 It is a client-side Fabric mod for Minecraft Java 26.3. It has its own tuned look for vanilla Minecraft and for the Complementary shader packs (Reimagined and Unbound, through Iris), and almost everything in it can be changed in the settings.
 
 ## What it does
@@ -16,7 +20,7 @@ The sky turns with Minecraft's clock, and the calendar moves on too. By default 
 
 ### All 88 constellations
 
-Hold a spyglass and the constellations draw themselves: the lines first, then a pixel-art figure. Click one to see its name.
+Hold a spyglass and the constellations draw themselves: the lines first, then a pixel-art figure. Click once to see its name, and double click to see its story and facts.
 
 ![Orion with its lines, figure and name](docs/images/constellation-orion.jpg)
 
@@ -95,7 +99,7 @@ Your latitude follows your position. By default Z 0 is the equator, and the sky 
 **Constellations**
 
 - All 88, with lines that draw themselves and pixel-art figures
-- Click one to see its name. Each has a story and facts
+- Click once to see its name, double click to see the story and facts
 - Show them as lines, pixel art, both or off, one at a time or all at once
 
 **Planets, moons and visitors**
@@ -257,4 +261,4 @@ The code is under the [MIT License](LICENSE). The bundled star, constellation an
 
 ## Made with AI assistance
 
-The code, pixel art scripts, and most in-game facts were written with Claude. The star, constellation and deep-sky data come from real catalogues, credited in the code repo.
+The code, pixel art scripts, and most in-game facts were written with Claude. The star, constellation and deep-sky data come from real catalogues, credited in the code repo. Due to the number of objects facts are largely AI gathered, but I tried to pull them directly from reputable sources and manually checked the quality for many. Please report any issues if you find them.
